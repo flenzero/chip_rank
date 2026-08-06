@@ -36,16 +36,29 @@ test("server-renders the ChipRank workspace", async () => {
   assert.match(html, /手机 GPU 能效/);
   assert.match(html, /笔记本显卡能效/);
   assert.match(html, /台式机 GPU 性能/);
+  assert.match(html, /完整表格/);
+  assert.match(html, /规格二级界面/);
   assert.match(html, /数据来源/);
+  assert.match(html, /硬核搞机宅/);
   assert.doesNotMatch(html, /codex-preview|SkeletonPreview|react-loading-skeleton/i);
 });
 
 test("keeps generated data and source images available", async () => {
   const data = await readFile(new URL("../app/chipData.ts", import.meta.url), "utf8");
   assert.match(data, /骁龙 8 Elite Gen5/);
+  assert.match(data, /"CPU 组成": "8\(2\+6\)"/);
+  assert.match(data, /"GPU": "Adreno 840"/);
   assert.match(data, /RTX 5090D/);
+  assert.match(data, /Arc B570/);
+  assert.match(data, /i5-9400F/);
   assert.match(data, /CineBench R23 多核分/);
   assert.match(data, /3DMark Time Spy DX12 图形分/);
+  assert.match(data, /B 站 UP 主：硬核搞机宅/);
+
+  const desktopCpuRows = data.match(/"unit": "CineBench R23 多核分"/g) ?? [];
+  const desktopGpuRows = data.match(/"unit": "3DMark Time Spy DX12 图形分"/g) ?? [];
+  assert.ok(desktopCpuRows.length >= 95);
+  assert.ok(desktopGpuRows.length >= 90);
 
   await access(new URL("public/source-images/desktop-cpu.jpg", projectRoot));
   await access(new URL("public/source-images/desktop-gpu.jpg", projectRoot));

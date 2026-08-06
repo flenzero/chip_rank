@@ -248,10 +248,20 @@ a {
 
 .bar-row {
   align-items: center;
+  background: transparent;
+  border: 0;
+  color: inherit;
   display: grid;
   gap: 12px;
   grid-template-columns: 42px minmax(0, 1fr);
   min-height: 48px;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+
+.bar-row:hover .bar-track {
+  background: #dfe8e5;
 }
 
 .rank-index {
@@ -391,6 +401,86 @@ a {
   text-align: right;
 }
 
+.detail-hint {
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+  padding-top: 16px;
+}
+
+.detail-hint p {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.detail-hint span {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.table-section {
+  border-top: 1px solid var(--line);
+  padding: 28px 32px;
+}
+
+.full-table-wrap {
+  overflow-x: auto;
+}
+
+.full-rank-table {
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 860px;
+  width: 100%;
+}
+
+.full-rank-table th,
+.full-rank-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 11px 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.full-rank-table th {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.full-rank-table td:first-child,
+.full-rank-table td:nth-child(4) {
+  font-family: var(--font-geist-mono), monospace;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.full-rank-table td:nth-child(2) {
+  font-weight: 800;
+  min-width: 230px;
+}
+
+.brand-dot {
+  border-radius: 50%;
+  display: inline-block;
+  height: 9px;
+  margin-right: 7px;
+  width: 9px;
+}
+
+.spec-link {
+  background: var(--ink);
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  min-height: 30px;
+  padding: 6px 10px;
+}
+
 .curve-section {
   border-top: 1px solid var(--line);
 }
@@ -491,6 +581,95 @@ a {
   white-space: nowrap;
 }
 
+.spec-backdrop {
+  inset: 0;
+  position: fixed;
+  z-index: 30;
+}
+
+.spec-scrim {
+  background: rgba(17, 23, 22, 0.46);
+  border: 0;
+  height: 100%;
+  inset: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.spec-drawer {
+  background: #fff;
+  border-left: 1px solid var(--line);
+  box-shadow: -24px 0 60px rgba(17, 23, 22, 0.18);
+  height: 100%;
+  max-width: 560px;
+  overflow-y: auto;
+  padding: 28px;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: min(92vw, 560px);
+}
+
+.spec-drawer header {
+  align-items: flex-start;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 18px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 18px;
+}
+
+.spec-drawer header p {
+  font-size: 13px;
+  font-weight: 900;
+  margin: 0 0 8px;
+}
+
+.spec-drawer header h2 {
+  font-size: clamp(24px, 4vw, 36px);
+  line-height: 1.05;
+  margin: 0;
+}
+
+.spec-drawer header button {
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 800;
+  min-height: 36px;
+  padding: 8px 12px;
+}
+
+.spec-grid {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+}
+
+.spec-grid div {
+  background: var(--surface-soft);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.spec-grid dt {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.spec-grid dd {
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.45;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 1080px) {
   .category-tabs {
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -535,7 +714,8 @@ a {
   .side-panel,
   .curve-section,
   .site-footer,
-  .control-strip {
+  .control-strip,
+  .table-section {
     padding-left: 18px;
     padding-right: 18px;
   }
@@ -581,5 +761,12 @@ a {
 
   .source-images {
     justify-content: flex-start;
+  }
+
+  .spec-drawer {
+    border-left: 0;
+    max-width: none;
+    padding: 22px 18px;
+    width: 100%;
   }
 }
