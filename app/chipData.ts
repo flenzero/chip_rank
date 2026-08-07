@@ -73,7 +73,6 @@ export const chipData = {
         "核心频率": "4610 MHz",
         "GPU": "Adreno 840",
         "综合评分": "97",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -90,7 +89,6 @@ export const chipData = {
         "核心频率": "4260 MHz",
         "GPU": "Apple A19 Pro GPU",
         "综合评分": "93",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -107,7 +105,6 @@ export const chipData = {
         "核心频率": "4260 MHz",
         "GPU": "Apple A19 Pro GPU",
         "综合评分": "93",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -124,7 +121,6 @@ export const chipData = {
         "核心频率": "4210 MHz",
         "GPU": "Mali-G1 Ultra MP12",
         "综合评分": "96",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -141,7 +137,6 @@ export const chipData = {
         "核心频率": "4320 MHz",
         "GPU": "Adreno 830",
         "综合评分": "90",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -158,7 +153,6 @@ export const chipData = {
         "核心频率": "4050 MHz",
         "GPU": "Apple A18 Pro GPU",
         "综合评分": "84",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -175,7 +169,6 @@ export const chipData = {
         "核心频率": "3800 MHz",
         "GPU": "Adreno 829",
         "综合评分": "86",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -192,7 +185,6 @@ export const chipData = {
         "核心频率": "3900 MHz",
         "GPU": "Mali-G925 MP16",
         "综合评分": "86",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -215,7 +207,6 @@ export const chipData = {
         "核心频率": "4050 MHz",
         "GPU": "Apple A18 Pro GPU",
         "综合评分": "84",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -232,7 +223,6 @@ export const chipData = {
         "核心频率": "3620 MHz",
         "GPU": "Mali-G925 MP12",
         "综合评分": "88",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -255,7 +245,6 @@ export const chipData = {
         "核心频率": "3250 MHz",
         "GPU": "Mali-G720 MP12",
         "综合评分": "78",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -272,7 +261,6 @@ export const chipData = {
         "核心频率": "3780 MHz",
         "GPU": "Apple A17 GPU",
         "综合评分": "76",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -289,7 +277,6 @@ export const chipData = {
         "核心频率": "3300 MHz",
         "GPU": "Adreno 750",
         "综合评分": "77",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -306,7 +293,6 @@ export const chipData = {
         "核心频率": "3210 MHz",
         "GPU": "Samsung Xclipse 940",
         "综合评分": "72",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -323,7 +309,6 @@ export const chipData = {
         "核心频率": "3460 MHz",
         "GPU": "Apple A16 GPU",
         "综合评分": "73",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -340,7 +325,6 @@ export const chipData = {
         "核心频率": "3250 MHz",
         "GPU": "Mali-G720 MP7",
         "综合评分": "65",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -357,7 +341,6 @@ export const chipData = {
         "核心频率": "3230 MHz",
         "GPU": "Apple A15 GPU",
         "综合评分": "66",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -374,7 +357,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 740",
         "综合评分": "63",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -391,7 +373,6 @@ export const chipData = {
         "核心频率": "3230 MHz",
         "GPU": "Apple A15 GPU",
         "综合评分": "66",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -408,7 +389,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Adreno 735",
         "综合评分": "62",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -425,7 +405,6 @@ export const chipData = {
         "核心频率": "3350 MHz",
         "GPU": "Mali-G715 MP11",
         "综合评分": "63",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -442,7 +421,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Adreno 732",
         "综合评分": "61",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -459,7 +437,6 @@ export const chipData = {
         "核心频率": "2500 MHz",
         "GPU": "Maleoon 920",
         "综合评分": "47",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -476,7 +453,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Apple A14 GPU",
         "综合评分": "61",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -493,7 +469,6 @@ export const chipData = {
         "核心频率": "3050 MHz",
         "GPU": "Mali-G715 MP11",
         "综合评分": "62",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -510,7 +485,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Apple A14 GPU",
         "综合评分": "61",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -527,7 +501,6 @@ export const chipData = {
         "核心频率": "3050 MHz",
         "GPU": "Mali-G710 MP10",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -544,7 +517,6 @@ export const chipData = {
         "核心频率": "3350 MHz",
         "GPU": "Mali-G615 MP6",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -561,7 +533,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 730",
         "综合评分": "57",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -578,7 +549,6 @@ export const chipData = {
         "核心频率": "2490 MHz",
         "GPU": "Apple A12 GPU",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -595,7 +565,6 @@ export const chipData = {
         "核心频率": "2490 MHz",
         "GPU": "Apple A12 GPU",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -612,7 +581,6 @@ export const chipData = {
         "核心频率": "2300 MHz",
         "GPU": "Maleoon 910",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -629,7 +597,6 @@ export const chipData = {
         "核心频率": "2910 MHz",
         "GPU": "Adreno 725",
         "综合评分": "51",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -646,7 +613,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Mali-G715 MP7",
         "综合评分": "57",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -663,7 +629,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Adreno 730",
         "综合评分": "52",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -680,7 +645,6 @@ export const chipData = {
         "核心频率": "2910 MHz",
         "GPU": "Mali-G715 MP7",
         "综合评分": "56",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -697,7 +661,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Samsung Xclipse 920",
         "综合评分": "53",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -714,7 +677,6 @@ export const chipData = {
         "核心频率": "2620 MHz",
         "GPU": "Maleoon 910",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -731,7 +693,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Mali-G610 MP6",
         "综合评分": "46",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -748,7 +709,6 @@ export const chipData = {
         "核心频率": "2995 MHz",
         "GPU": "Adreno 660",
         "综合评分": "50",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -765,7 +725,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 660",
         "综合评分": "47",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -782,7 +741,6 @@ export const chipData = {
         "核心频率": "2650 MHz",
         "GPU": "Apple A13 GPU",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -799,7 +757,6 @@ export const chipData = {
         "核心频率": "2900 MHz",
         "GPU": "Mali-G78 MP14",
         "综合评分": "44",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -816,7 +773,6 @@ export const chipData = {
         "核心频率": "3130 MHz",
         "GPU": "Mali-G78 MP24",
         "综合评分": "46",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -839,7 +795,6 @@ export const chipData = {
         "核心频率": "2850 MHz",
         "GPU": "Mali-G610 MP6",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -862,7 +817,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Adreno 650",
         "综合评分": "43",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -879,7 +833,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 650",
         "综合评分": "44",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -896,7 +849,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 650",
         "综合评分": "43",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -919,7 +871,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Mali-G77 MP9",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -936,7 +887,6 @@ export const chipData = {
         "核心频率": "2490 MHz",
         "GPU": "Apple A12 GPU",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -953,7 +903,6 @@ export const chipData = {
         "核心频率": "2490 MHz",
         "GPU": "Apple A12 GPU",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -970,7 +919,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Mali-G78 MP20",
         "综合评分": "47",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -999,7 +947,6 @@ export const chipData = {
         "核心频率": "2730 MHz",
         "GPU": "Mali-G77 MP11",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1016,7 +963,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 710",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1033,7 +979,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G77 MP9",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1050,7 +995,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 642",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1067,7 +1011,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 642",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1090,7 +1033,6 @@ export const chipData = {
         "核心频率": "2700 MHz",
         "GPU": "Adreno 642",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1113,7 +1055,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G77 MP9",
         "综合评分": "39",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1130,7 +1071,6 @@ export const chipData = {
         "核心频率": "2390 MHz",
         "GPU": "Apple A11 GPU",
         "综合评分": "35",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1147,7 +1087,6 @@ export const chipData = {
         "核心频率": "2960 MHz",
         "GPU": "Adreno 640",
         "综合评分": "39",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1164,7 +1103,6 @@ export const chipData = {
         "核心频率": "2960 MHz",
         "GPU": "Adreno 640",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1181,7 +1119,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 640",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1204,7 +1141,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 644",
         "综合评分": "39",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1221,7 +1157,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Mali-G610 MP4",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1238,7 +1173,6 @@ export const chipData = {
         "核心频率": "2730 MHz",
         "GPU": "Mali-G76 MP12",
         "综合评分": "35",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1255,7 +1189,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 710",
         "综合评分": "36",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1272,7 +1205,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "-",
         "综合评分": "37",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1289,7 +1221,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G76 MP10",
         "综合评分": "35",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1306,7 +1237,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G68 MP4",
         "综合评分": "37",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1329,7 +1259,6 @@ export const chipData = {
         "核心频率": "2340 MHz",
         "GPU": "PowerVR GT7600",
         "综合评分": "28",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1346,7 +1275,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G57 MP5",
         "综合评分": "33",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1369,7 +1297,6 @@ export const chipData = {
         "核心频率": "2360 MHz",
         "GPU": "Mali-G57 MP6",
         "综合评分": "33",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1386,7 +1313,6 @@ export const chipData = {
         "核心频率": "2500 MHz",
         "GPU": "Mali-G68 MP4",
         "综合评分": "37",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1403,7 +1329,6 @@ export const chipData = {
         "核心频率": "2900 MHz",
         "GPU": "Mali-G72 MP18",
         "综合评分": "30",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1426,7 +1351,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 613",
         "综合评分": "34",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1443,7 +1367,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Adreno 630",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1460,7 +1383,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 619",
         "综合评分": "33",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1483,7 +1405,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 619",
         "综合评分": "32",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1500,7 +1421,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 619",
         "综合评分": "30",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1523,7 +1443,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Mali-G57 MP4",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1540,7 +1459,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Mali-G76 MP5",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1557,7 +1475,6 @@ export const chipData = {
         "核心频率": "2270 MHz",
         "GPU": "-",
         "综合评分": "32",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1574,7 +1491,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 620",
         "综合评分": "32",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1597,7 +1513,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Mali-G57 MP2",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1614,7 +1529,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Mali-G57 MP3",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1631,7 +1545,6 @@ export const chipData = {
         "核心频率": "2340 MHz",
         "GPU": "PowerVR GT7600",
         "综合评分": "28",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1660,7 +1573,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Mali-G57 MP2",
         "综合评分": "30",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1677,7 +1589,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 618",
         "综合评分": "30",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1694,7 +1605,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 619",
         "综合评分": "29",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1711,7 +1621,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 612",
         "综合评分": "27",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1728,7 +1637,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Mali-G57 MP3",
         "综合评分": "29",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1745,7 +1653,6 @@ export const chipData = {
         "核心频率": "2360 MHz",
         "GPU": "Mali-G72 MP12",
         "综合评分": "26",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1768,7 +1675,6 @@ export const chipData = {
         "核心频率": "2450 MHz",
         "GPU": "Adreno 540",
         "综合评分": "26",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1791,7 +1697,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 610",
         "综合评分": "28",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1808,7 +1713,6 @@ export const chipData = {
         "核心频率": "2360 MHz",
         "GPU": "Mali-G71 MP8",
         "综合评分": "21",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1825,7 +1729,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 616",
         "综合评分": "25",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1842,7 +1745,6 @@ export const chipData = {
         "核心频率": "2314 MHz",
         "GPU": "Mali-G71 MP20",
         "综合评分": "25",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1859,7 +1761,6 @@ export const chipData = {
         "核心频率": "2300 MHz",
         "GPU": "Mali-T880 MP12",
         "综合评分": "21",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1882,7 +1783,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 512",
         "综合评分": "21",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1899,7 +1799,6 @@ export const chipData = {
         "核心频率": "1850 MHz",
         "GPU": "PowerVR GT7600",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1922,7 +1821,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Mali-G57 MP1",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1945,7 +1843,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Mali-G52 MP2",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1962,7 +1859,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Mali-G51 MP4",
         "综合评分": "23",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1979,7 +1875,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 610",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -1996,7 +1891,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 610",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2019,7 +1913,6 @@ export const chipData = {
         "核心频率": "1820 MHz",
         "GPU": "Mali-G52 MP2",
         "综合评分": "23",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2048,7 +1941,6 @@ export const chipData = {
         "核心频率": "2342 MHz",
         "GPU": "Adreno 530",
         "综合评分": "21",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2071,7 +1963,6 @@ export const chipData = {
         "核心频率": "1800 MHz",
         "GPU": "Adreno 509",
         "综合评分": "20",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2106,7 +1997,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 506",
         "综合评分": "18",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2159,7 +2049,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 505",
         "综合评分": "20",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2176,7 +2065,6 @@ export const chipData = {
         "核心频率": "1400 MHz",
         "GPU": "Adreno 505",
         "综合评分": "13",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2255,7 +2143,6 @@ export const chipData = {
         "核心频率": "4210 MHz",
         "GPU": "Mali-G1 Ultra MP12",
         "综合评分": "96",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2272,7 +2159,6 @@ export const chipData = {
         "核心频率": "4610 MHz",
         "GPU": "Adreno 840",
         "综合评分": "97",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2289,7 +2175,6 @@ export const chipData = {
         "核心频率": "4260 MHz",
         "GPU": "Apple A19 Pro GPU",
         "综合评分": "93",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2312,7 +2197,6 @@ export const chipData = {
         "核心频率": "3620 MHz",
         "GPU": "Mali-G925 MP12",
         "综合评分": "88",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2329,7 +2213,6 @@ export const chipData = {
         "核心频率": "4260 MHz",
         "GPU": "Apple A19 Pro GPU",
         "综合评分": "93",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2346,7 +2229,6 @@ export const chipData = {
         "核心频率": "4320 MHz",
         "GPU": "Adreno 830",
         "综合评分": "90",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2363,7 +2245,6 @@ export const chipData = {
         "核心频率": "3900 MHz",
         "GPU": "Mali-G925 MP16",
         "综合评分": "86",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2380,7 +2261,6 @@ export const chipData = {
         "核心频率": "3800 MHz",
         "GPU": "Adreno 829",
         "综合评分": "86",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2397,7 +2277,6 @@ export const chipData = {
         "核心频率": "3250 MHz",
         "GPU": "Mali-G720 MP12",
         "综合评分": "78",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2414,7 +2293,6 @@ export const chipData = {
         "核心频率": "3300 MHz",
         "GPU": "Adreno 750",
         "综合评分": "77",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2431,7 +2309,6 @@ export const chipData = {
         "核心频率": "4050 MHz",
         "GPU": "Apple A18 Pro GPU",
         "综合评分": "84",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2454,7 +2331,6 @@ export const chipData = {
         "核心频率": "4050 MHz",
         "GPU": "Apple A18 Pro GPU",
         "综合评分": "84",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2471,7 +2347,6 @@ export const chipData = {
         "核心频率": "3780 MHz",
         "GPU": "Apple A17 GPU",
         "综合评分": "76",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2488,7 +2363,6 @@ export const chipData = {
         "核心频率": "3250 MHz",
         "GPU": "Mali-G720 MP7",
         "综合评分": "65",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2505,7 +2379,6 @@ export const chipData = {
         "核心频率": "3350 MHz",
         "GPU": "Mali-G715 MP11",
         "综合评分": "63",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2522,7 +2395,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 740",
         "综合评分": "63",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2539,7 +2411,6 @@ export const chipData = {
         "核心频率": "3210 MHz",
         "GPU": "Samsung Xclipse 940",
         "综合评分": "72",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2556,7 +2427,6 @@ export const chipData = {
         "核心频率": "3050 MHz",
         "GPU": "Mali-G715 MP11",
         "综合评分": "62",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2573,7 +2443,6 @@ export const chipData = {
         "核心频率": "2490 MHz",
         "GPU": "Apple A12 GPU",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2590,7 +2459,6 @@ export const chipData = {
         "核心频率": "3350 MHz",
         "GPU": "Mali-G615 MP6",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2607,7 +2475,6 @@ export const chipData = {
         "核心频率": "3460 MHz",
         "GPU": "Apple A16 GPU",
         "综合评分": "73",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2624,7 +2491,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Adreno 735",
         "综合评分": "62",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2641,7 +2507,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Adreno 732",
         "综合评分": "61",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2658,7 +2523,6 @@ export const chipData = {
         "核心频率": "2490 MHz",
         "GPU": "Apple A12 GPU",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2675,7 +2539,6 @@ export const chipData = {
         "核心频率": "3230 MHz",
         "GPU": "Apple A15 GPU",
         "综合评分": "66",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2692,7 +2555,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 730",
         "综合评分": "57",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2709,7 +2571,6 @@ export const chipData = {
         "核心频率": "3230 MHz",
         "GPU": "Apple A15 GPU",
         "综合评分": "66",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2726,7 +2587,6 @@ export const chipData = {
         "核心频率": "3050 MHz",
         "GPU": "Mali-G710 MP10",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2743,7 +2603,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Apple A14 GPU",
         "综合评分": "61",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2760,7 +2619,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Mali-G715 MP7",
         "综合评分": "57",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2777,7 +2635,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Adreno 730",
         "综合评分": "52",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2794,7 +2651,6 @@ export const chipData = {
         "核心频率": "2910 MHz",
         "GPU": "Mali-G715 MP7",
         "综合评分": "56",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2817,7 +2673,6 @@ export const chipData = {
         "核心频率": "2910 MHz",
         "GPU": "Adreno 725",
         "综合评分": "51",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2834,7 +2689,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Apple A14 GPU",
         "综合评分": "61",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2851,7 +2705,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Samsung Xclipse 920",
         "综合评分": "53",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2868,7 +2721,6 @@ export const chipData = {
         "核心频率": "2500 MHz",
         "GPU": "Maleoon 920",
         "综合评分": "47",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2885,7 +2737,6 @@ export const chipData = {
         "核心频率": "2650 MHz",
         "GPU": "Apple A13 GPU",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2902,7 +2753,6 @@ export const chipData = {
         "核心频率": "3130 MHz",
         "GPU": "Mali-G78 MP24",
         "综合评分": "46",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2925,7 +2775,6 @@ export const chipData = {
         "核心频率": "2300 MHz",
         "GPU": "Maleoon 910",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2942,7 +2791,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Mali-G78 MP20",
         "综合评分": "47",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2959,7 +2807,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Mali-G610 MP6",
         "综合评分": "46",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2976,7 +2823,6 @@ export const chipData = {
         "核心频率": "2620 MHz",
         "GPU": "Maleoon 910",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -2993,7 +2839,6 @@ export const chipData = {
         "核心频率": "2900 MHz",
         "GPU": "Mali-G78 MP14",
         "综合评分": "44",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3010,7 +2855,6 @@ export const chipData = {
         "核心频率": "2995 MHz",
         "GPU": "Adreno 660",
         "综合评分": "50",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3027,7 +2871,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 660",
         "综合评分": "47",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3044,7 +2887,6 @@ export const chipData = {
         "核心频率": "2850 MHz",
         "GPU": "Mali-G610 MP6",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3061,7 +2903,6 @@ export const chipData = {
         "核心频率": "2490 MHz",
         "GPU": "Apple A12 GPU",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3090,7 +2931,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Adreno 650",
         "综合评分": "43",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3107,7 +2947,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Mali-G610 MP4",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3124,7 +2963,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 650",
         "综合评分": "44",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3147,7 +2985,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 650",
         "综合评分": "43",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3164,7 +3001,6 @@ export const chipData = {
         "核心频率": "2490 MHz",
         "GPU": "Apple A12 GPU",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3181,7 +3017,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Mali-G77 MP9",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3198,7 +3033,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "-",
         "综合评分": "37",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3215,7 +3049,6 @@ export const chipData = {
         "核心频率": "2340 MHz",
         "GPU": "PowerVR GT7600",
         "综合评分": "28",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3232,7 +3065,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G77 MP9",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3249,7 +3081,6 @@ export const chipData = {
         "核心频率": "2730 MHz",
         "GPU": "Mali-G77 MP11",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3266,7 +3097,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G77 MP9",
         "综合评分": "39",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3283,7 +3113,6 @@ export const chipData = {
         "核心频率": "2960 MHz",
         "GPU": "Adreno 640",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3300,7 +3129,6 @@ export const chipData = {
         "核心频率": "2960 MHz",
         "GPU": "Adreno 640",
         "综合评分": "39",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3329,7 +3157,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 640",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3346,7 +3173,6 @@ export const chipData = {
         "核心频率": "2730 MHz",
         "GPU": "Mali-G76 MP12",
         "综合评分": "35",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3363,7 +3189,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 644",
         "综合评分": "39",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3386,7 +3211,6 @@ export const chipData = {
         "核心频率": "2700 MHz",
         "GPU": "Adreno 642",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3409,7 +3233,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 710",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3426,7 +3249,6 @@ export const chipData = {
         "核心频率": "2390 MHz",
         "GPU": "Apple A11 GPU",
         "综合评分": "35",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3443,7 +3265,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 642",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3460,7 +3281,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G76 MP10",
         "综合评分": "35",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3477,7 +3297,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 642",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3494,7 +3313,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G57 MP5",
         "综合评分": "33",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3523,7 +3341,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G68 MP4",
         "综合评分": "37",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3540,7 +3357,6 @@ export const chipData = {
         "核心频率": "2500 MHz",
         "GPU": "Mali-G68 MP4",
         "综合评分": "37",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3557,7 +3373,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 710",
         "综合评分": "36",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3580,7 +3395,6 @@ export const chipData = {
         "核心频率": "2360 MHz",
         "GPU": "Mali-G57 MP6",
         "综合评分": "33",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3603,7 +3417,6 @@ export const chipData = {
         "核心频率": "2900 MHz",
         "GPU": "Mali-G72 MP18",
         "综合评分": "30",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3626,7 +3439,6 @@ export const chipData = {
         "核心频率": "2340 MHz",
         "GPU": "PowerVR GT7600",
         "综合评分": "28",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3643,7 +3455,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Adreno 630",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3660,7 +3471,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Mali-G57 MP3",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3677,7 +3487,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 620",
         "综合评分": "32",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3694,7 +3503,6 @@ export const chipData = {
         "核心频率": "2450 MHz",
         "GPU": "Adreno 540",
         "综合评分": "26",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3711,7 +3519,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 619",
         "综合评分": "33",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3728,7 +3535,6 @@ export const chipData = {
         "核心频率": "2270 MHz",
         "GPU": "-",
         "综合评分": "32",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3751,7 +3557,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Mali-G57 MP4",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3768,7 +3573,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Mali-G76 MP5",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3785,7 +3589,6 @@ export const chipData = {
         "核心频率": "2314 MHz",
         "GPU": "Mali-G71 MP20",
         "综合评分": "25",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3802,7 +3605,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 619",
         "综合评分": "32",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3819,7 +3621,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 619",
         "综合评分": "30",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3836,7 +3637,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 618",
         "综合评分": "30",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3853,7 +3653,6 @@ export const chipData = {
         "核心频率": "2342 MHz",
         "GPU": "Adreno 530",
         "综合评分": "21",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3876,7 +3675,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Mali-G57 MP2",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3893,7 +3691,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 619",
         "综合评分": "29",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3916,7 +3713,6 @@ export const chipData = {
         "核心频率": "2360 MHz",
         "GPU": "Mali-G72 MP12",
         "综合评分": "26",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3939,7 +3735,6 @@ export const chipData = {
         "核心频率": "1850 MHz",
         "GPU": "PowerVR GT7600",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3956,7 +3751,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Mali-G57 MP2",
         "综合评分": "30",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3973,7 +3767,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 616",
         "综合评分": "25",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -3990,7 +3783,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Mali-G57 MP3",
         "综合评分": "29",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4013,7 +3805,6 @@ export const chipData = {
         "核心频率": "2300 MHz",
         "GPU": "Mali-T880 MP12",
         "综合评分": "21",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4036,7 +3827,6 @@ export const chipData = {
         "核心频率": "2360 MHz",
         "GPU": "Mali-G71 MP8",
         "综合评分": "21",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4059,7 +3849,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 613",
         "综合评分": "34",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4094,7 +3883,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 610",
         "综合评分": "28",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4111,7 +3899,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 612",
         "综合评分": "27",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4146,7 +3933,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Mali-G52 MP2",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4163,7 +3949,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 512",
         "综合评分": "21",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4198,7 +3983,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 610",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4221,7 +4005,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 610",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4244,7 +4027,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Mali-G51 MP4",
         "综合评分": "23",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4261,7 +4043,6 @@ export const chipData = {
         "核心频率": "1820 MHz",
         "GPU": "Mali-G52 MP2",
         "综合评分": "23",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4284,7 +4065,6 @@ export const chipData = {
         "核心频率": "1800 MHz",
         "GPU": "Adreno 509",
         "综合评分": "20",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4313,7 +4093,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Mali-G57 MP1",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4354,7 +4133,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 505",
         "综合评分": "20",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4371,7 +4149,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 506",
         "综合评分": "18",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4388,7 +4165,6 @@ export const chipData = {
         "核心频率": "1400 MHz",
         "GPU": "Adreno 505",
         "综合评分": "13",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4425,7 +4201,6 @@ export const chipData = {
         "核心频率": "3900 MHz",
         "GPU": "Mali-G925 MP16",
         "综合评分": "86",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4442,7 +4217,6 @@ export const chipData = {
         "核心频率": "4320 MHz",
         "GPU": "Adreno 830",
         "综合评分": "90",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4459,7 +4233,6 @@ export const chipData = {
         "核心频率": "3620 MHz",
         "GPU": "Mali-G925 MP12",
         "综合评分": "88",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4476,7 +4249,6 @@ export const chipData = {
         "核心频率": "3250 MHz",
         "GPU": "Mali-G720 MP7",
         "综合评分": "65",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4493,7 +4265,6 @@ export const chipData = {
         "核心频率": "3780 MHz",
         "GPU": "Apple A17 GPU",
         "综合评分": "76",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4510,7 +4281,6 @@ export const chipData = {
         "核心频率": "3400 MHz",
         "GPU": "Mali-G720 MP12",
         "综合评分": "78",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4527,7 +4297,6 @@ export const chipData = {
         "核心频率": "3300 MHz",
         "GPU": "Adreno 750",
         "综合评分": "77",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4544,7 +4313,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Adreno 732",
         "综合评分": "61",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4561,7 +4329,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 740",
         "综合评分": "63",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4578,7 +4345,6 @@ export const chipData = {
         "核心频率": "3350 MHz",
         "GPU": "Mali-G715 MP11",
         "综合评分": "63",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4595,7 +4361,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Apple A14 GPU",
         "综合评分": "61",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4612,7 +4377,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Adreno 735",
         "综合评分": "62",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4629,7 +4393,6 @@ export const chipData = {
         "核心频率": "2850 MHz",
         "GPU": "Mali-G610 MP6",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4646,7 +4409,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Mali-G610 MP6",
         "综合评分": "46",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4663,7 +4425,6 @@ export const chipData = {
         "核心频率": "2910 MHz",
         "GPU": "Adreno 725",
         "综合评分": "51",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4680,7 +4441,6 @@ export const chipData = {
         "核心频率": "3350 MHz",
         "GPU": "Mali-G615 MP6",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4697,7 +4457,6 @@ export const chipData = {
         "核心频率": "3130 MHz",
         "GPU": "Mali-G78 MP24",
         "综合评分": "46",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4714,7 +4473,6 @@ export const chipData = {
         "核心频率": "3210 MHz",
         "GPU": "Samsung Xclipse 940",
         "综合评分": "72",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4731,7 +4489,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 730",
         "综合评分": "57",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4748,7 +4505,6 @@ export const chipData = {
         "核心频率": "3050 MHz",
         "GPU": "Mali-G710 MP10",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4765,7 +4521,6 @@ export const chipData = {
         "核心频率": "2650 MHz",
         "GPU": "Apple A13 GPU",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4782,7 +4537,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Mali-G715 MP7",
         "综合评分": "57",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4799,7 +4553,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 650",
         "综合评分": "43",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4816,7 +4569,6 @@ export const chipData = {
         "核心频率": "2620 MHz",
         "GPU": "Maleoon 910",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4833,7 +4585,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 642",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4850,7 +4601,6 @@ export const chipData = {
         "核心频率": "2910 MHz",
         "GPU": "Mali-G715 MP7",
         "综合评分": "56",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4867,7 +4617,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 660",
         "综合评分": "47",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4884,7 +4633,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Mali-G77 MP9",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4901,7 +4649,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 619",
         "综合评分": "33",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4918,7 +4665,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 640",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4935,7 +4681,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 644",
         "综合评分": "39",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4952,7 +4697,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 642",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4969,7 +4713,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G57 MP5",
         "综合评分": "33",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -4986,7 +4729,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 613",
         "综合评分": "34",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5003,7 +4745,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G68 MP4",
         "综合评分": "37",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5020,7 +4761,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 619",
         "综合评分": "32",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5037,7 +4777,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Adreno 730",
         "综合评分": "52",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5054,7 +4793,6 @@ export const chipData = {
         "核心频率": "2500 MHz",
         "GPU": "Mali-G68 MP4",
         "综合评分": "37",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5077,7 +4815,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Mali-G57 MP2",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5094,7 +4831,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Mali-G57 MP3",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5111,7 +4847,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Mali-G57 MP2",
         "综合评分": "30",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5128,7 +4863,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Adreno 630",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5151,7 +4885,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 610",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5180,7 +4913,6 @@ export const chipData = {
         "核心频率": "2150 MHz",
         "GPU": "Adreno 530",
         "综合评分": "20",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5235,7 +4967,6 @@ export const chipData = {
         "核心频率": "3620 MHz",
         "GPU": "Mali-G925 MP12",
         "综合评分": "88",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5254,7 +4985,6 @@ export const chipData = {
         "核心频率": "4320 MHz",
         "GPU": "Adreno 830",
         "综合评分": "90",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5281,7 +5011,6 @@ export const chipData = {
         "核心频率": "3900 MHz",
         "GPU": "Mali-G925 MP16",
         "综合评分": "86",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5300,7 +5029,6 @@ export const chipData = {
         "核心频率": "3250 MHz",
         "GPU": "Mali-G720 MP12",
         "综合评分": "78",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5319,7 +5047,6 @@ export const chipData = {
         "核心频率": "3800 MHz",
         "GPU": "Adreno 829",
         "综合评分": "86",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5338,7 +5065,6 @@ export const chipData = {
         "核心频率": "3300 MHz",
         "GPU": "Adreno 750",
         "综合评分": "77",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5357,7 +5083,6 @@ export const chipData = {
         "核心频率": "4050 MHz",
         "GPU": "Apple A18 Pro GPU",
         "综合评分": "84",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5384,7 +5109,6 @@ export const chipData = {
         "核心频率": "4050 MHz",
         "GPU": "Apple A18 Pro GPU",
         "综合评分": "84",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5403,7 +5127,6 @@ export const chipData = {
         "核心频率": "3210 MHz",
         "GPU": "Samsung Xclipse 940",
         "综合评分": "72",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5422,7 +5145,6 @@ export const chipData = {
         "核心频率": "3780 MHz",
         "GPU": "Apple A17 GPU",
         "综合评分": "76",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5441,7 +5163,6 @@ export const chipData = {
         "核心频率": "3250 MHz",
         "GPU": "Mali-G720 MP7",
         "综合评分": "65",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5460,7 +5181,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 740",
         "综合评分": "63",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5479,7 +5199,6 @@ export const chipData = {
         "核心频率": "3350 MHz",
         "GPU": "Mali-G715 MP11",
         "综合评分": "63",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5498,7 +5217,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 740",
         "综合评分": "63",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5517,7 +5235,6 @@ export const chipData = {
         "核心频率": "3050 MHz",
         "GPU": "Mali-G715 MP11",
         "综合评分": "62",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5536,7 +5253,6 @@ export const chipData = {
         "核心频率": "2490 MHz",
         "GPU": "Apple A12 GPU",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5555,7 +5271,6 @@ export const chipData = {
         "核心频率": "3460 MHz",
         "GPU": "Apple A16 GPU",
         "综合评分": "73",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5574,7 +5289,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Adreno 735",
         "综合评分": "62",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5593,7 +5307,6 @@ export const chipData = {
         "核心频率": "3350 MHz",
         "GPU": "Mali-G615 MP6",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5612,7 +5325,6 @@ export const chipData = {
         "核心频率": "2490 MHz",
         "GPU": "Apple A12 GPU",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5631,7 +5343,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Adreno 732",
         "综合评分": "61",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5650,7 +5361,6 @@ export const chipData = {
         "核心频率": "3230 MHz",
         "GPU": "Apple A15 GPU",
         "综合评分": "66",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5669,7 +5379,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 730",
         "综合评分": "57",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5688,7 +5397,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Adreno 730",
         "综合评分": "52",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5707,7 +5415,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Mali-G715 MP7",
         "综合评分": "57",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5726,7 +5433,6 @@ export const chipData = {
         "核心频率": "3230 MHz",
         "GPU": "Apple A15 GPU",
         "综合评分": "66",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5745,7 +5451,6 @@ export const chipData = {
         "核心频率": "2910 MHz",
         "GPU": "Mali-G715 MP7",
         "综合评分": "56",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5764,7 +5469,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Apple A14 GPU",
         "综合评分": "61",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5783,7 +5487,6 @@ export const chipData = {
         "核心频率": "3050 MHz",
         "GPU": "Mali-G710 MP10",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5802,7 +5505,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Samsung Xclipse 920",
         "综合评分": "53",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5821,7 +5523,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Apple A14 GPU",
         "综合评分": "61",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5840,7 +5541,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Mali-G78 MP20",
         "综合评分": "47",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5859,7 +5559,6 @@ export const chipData = {
         "核心频率": "2910 MHz",
         "GPU": "Adreno 725",
         "综合评分": "51",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5878,7 +5577,6 @@ export const chipData = {
         "核心频率": "3130 MHz",
         "GPU": "Mali-G78 MP24",
         "综合评分": "46",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5897,7 +5595,6 @@ export const chipData = {
         "核心频率": "2500 MHz",
         "GPU": "Maleoon 920",
         "综合评分": "47",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5916,7 +5613,6 @@ export const chipData = {
         "核心频率": "2650 MHz",
         "GPU": "Apple A13 GPU",
         "综合评分": "55",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5935,7 +5631,6 @@ export const chipData = {
         "核心频率": "2900 MHz",
         "GPU": "Mali-G78 MP14",
         "综合评分": "44",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5954,7 +5649,6 @@ export const chipData = {
         "核心频率": "2850 MHz",
         "GPU": "Mali-G610 MP6",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5973,7 +5667,6 @@ export const chipData = {
         "核心频率": "2300 MHz",
         "GPU": "Maleoon 910",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -5992,7 +5685,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 660",
         "综合评分": "47",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6011,7 +5703,6 @@ export const chipData = {
         "核心频率": "2620 MHz",
         "GPU": "Maleoon 910",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6030,7 +5721,6 @@ export const chipData = {
         "核心频率": "3100 MHz",
         "GPU": "Mali-G610 MP6",
         "综合评分": "46",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6057,7 +5747,6 @@ export const chipData = {
         "核心频率": "2490 MHz",
         "GPU": "Apple A12 GPU",
         "综合评分": "45",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6076,7 +5765,6 @@ export const chipData = {
         "核心频率": "3000 MHz",
         "GPU": "Mali-G77 MP9",
         "综合评分": "41",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6095,7 +5783,6 @@ export const chipData = {
         "核心频率": "3200 MHz",
         "GPU": "Adreno 650",
         "综合评分": "44",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6138,7 +5825,6 @@ export const chipData = {
         "核心频率": "2340 MHz",
         "GPU": "PowerVR GT7600",
         "综合评分": "28",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6157,7 +5843,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 650",
         "综合评分": "43",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6176,7 +5861,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "-",
         "综合评分": "37",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6195,7 +5879,6 @@ export const chipData = {
         "核心频率": "2840 MHz",
         "GPU": "Adreno 640",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6214,7 +5897,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 642",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6233,7 +5915,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 644",
         "综合评分": "39",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6260,7 +5941,6 @@ export const chipData = {
         "核心频率": "2700 MHz",
         "GPU": "Adreno 642",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6279,7 +5959,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 710",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6298,7 +5977,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G57 MP5",
         "综合评分": "33",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6317,7 +5995,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 642",
         "综合评分": "38",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6336,7 +6013,6 @@ export const chipData = {
         "核心频率": "2600 MHz",
         "GPU": "Mali-G68 MP4",
         "综合评分": "37",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6355,7 +6031,6 @@ export const chipData = {
         "核心频率": "2500 MHz",
         "GPU": "Mali-G68 MP4",
         "综合评分": "37",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6374,7 +6049,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 710",
         "综合评分": "36",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6409,7 +6083,6 @@ export const chipData = {
         "核心频率": "2800 MHz",
         "GPU": "Adreno 630",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6428,7 +6101,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Mali-G57 MP3",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6455,7 +6127,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Mali-G57 MP2",
         "综合评分": "31",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6474,7 +6145,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 619",
         "综合评分": "33",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6501,7 +6171,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Mali-G57 MP2",
         "综合评分": "30",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6520,7 +6189,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 619",
         "综合评分": "32",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6555,7 +6223,6 @@ export const chipData = {
         "核心频率": "2200 MHz",
         "GPU": "Adreno 613",
         "综合评分": "34",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6574,7 +6241,6 @@ export const chipData = {
         "核心频率": "2400 MHz",
         "GPU": "Adreno 610",
         "综合评分": "28",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     },
     {
@@ -6593,7 +6259,6 @@ export const chipData = {
         "核心频率": "2000 MHz",
         "GPU": "Adreno 610",
         "综合评分": "24",
-        "规格来源": "硬件性能排行榜（top.atechyun.com/soc，2026-08-05）"
       }
     }
   ],
@@ -6609,7 +6274,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "200W",
         "三级+二级缓存": "192+16MB"
       }
@@ -6625,7 +6289,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "170W",
         "三级+二级缓存": "64+16MB"
       }
@@ -6641,7 +6304,6 @@ export const chipData = {
         "核心/线程": "24 核 24 线程",
         "接口": "LGA 1851",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "36+40MB"
       }
@@ -6657,7 +6319,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "200W",
         "三级+二级缓存": "192+16MB"
       }
@@ -6673,7 +6334,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "170W",
         "三级+二级缓存": "128+16MB"
       }
@@ -6689,7 +6349,6 @@ export const chipData = {
         "核心/线程": "24 核 24 线程",
         "接口": "LGA 1851",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "36+40MB"
       }
@@ -6705,7 +6364,6 @@ export const chipData = {
         "核心/线程": "24 核 32 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "150W",
         "三级+二级缓存": "36+32MB"
       }
@@ -6721,7 +6379,6 @@ export const chipData = {
         "核心/线程": "24 核 32 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "36+32MB"
       }
@@ -6737,7 +6394,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "170W",
         "三级+二级缓存": "128+16MB"
       }
@@ -6753,7 +6409,6 @@ export const chipData = {
         "核心/线程": "24 核 32 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "150W",
         "三级+二级缓存": "36+32MB"
       }
@@ -6769,7 +6424,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "170W",
         "三级+二级缓存": "64+16MB"
       }
@@ -6785,7 +6439,6 @@ export const chipData = {
         "核心/线程": "24 核 32 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "36+32MB"
       }
@@ -6801,7 +6454,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "170W",
         "三级+二级缓存": "64+16MB"
       }
@@ -6817,7 +6469,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "170W",
         "三级+二级缓存": "64+16MB"
       }
@@ -6833,7 +6484,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W",
         "三级+二级缓存": "128+16MB"
       }
@@ -6849,7 +6499,6 @@ export const chipData = {
         "核心/线程": "20 核 20 线程",
         "接口": "LGA 1851",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "36+30MB"
       }
@@ -6865,7 +6514,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W",
         "三级+二级缓存": "128+16MB"
       }
@@ -6881,7 +6529,6 @@ export const chipData = {
         "核心/线程": "20 核 28 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "33+28MB"
       }
@@ -6897,7 +6544,6 @@ export const chipData = {
         "核心/线程": "12 核 24 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "64+12MB"
       }
@@ -6913,7 +6559,6 @@ export const chipData = {
         "核心/线程": "14 核 14 线程",
         "接口": "LGA 1851",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "30+30MB"
       }
@@ -6929,7 +6574,6 @@ export const chipData = {
         "核心/线程": "12 核 24 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "64+12MB"
       }
@@ -6945,7 +6589,6 @@ export const chipData = {
         "核心/线程": "16 核 24 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "30+24MB"
       }
@@ -6961,7 +6604,6 @@ export const chipData = {
         "核心/线程": "12 核 24 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "170W",
         "三级+二级缓存": "64+12MB"
       }
@@ -6977,7 +6619,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "64+8MB"
       }
@@ -6993,7 +6634,6 @@ export const chipData = {
         "核心/线程": "12 核 24 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "170W",
         "三级+二级缓存": "64+12MB"
       }
@@ -7009,7 +6649,6 @@ export const chipData = {
         "核心/线程": "16 核 32 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "64+8MB"
       }
@@ -7025,7 +6664,6 @@ export const chipData = {
         "核心/线程": "16 核 24 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "150W",
         "三级+二级缓存": "30+24MB"
       }
@@ -7041,7 +6679,6 @@ export const chipData = {
         "核心/线程": "16 核 24 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "30+24MB"
       }
@@ -7057,7 +6694,6 @@ export const chipData = {
         "核心/线程": "14 核 14 线程",
         "接口": "LGA 1851",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "24+26MB"
       }
@@ -7073,7 +6709,6 @@ export const chipData = {
         "核心/线程": "10-14 核混合架构（按原图型号核对）",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "24+20MB"
       }
@@ -7089,7 +6724,6 @@ export const chipData = {
         "核心/线程": "10-14 核混合架构（按原图型号核对）",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "24+20MB"
       }
@@ -7105,7 +6739,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+8MB"
       }
@@ -7121,7 +6754,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "96+8MB"
       }
@@ -7137,7 +6769,6 @@ export const chipData = {
         "核心/线程": "12 核 24 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "64+6MB"
       }
@@ -7153,7 +6784,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "96+8MB"
       }
@@ -7169,7 +6799,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "96+8MB"
       }
@@ -7185,7 +6814,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "96+8MB"
       }
@@ -7201,7 +6829,6 @@ export const chipData = {
         "核心/线程": "12 核 20 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "25+12MB"
       }
@@ -7217,7 +6844,6 @@ export const chipData = {
         "核心/线程": "12 核 24 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "64+6MB"
       }
@@ -7233,7 +6859,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "32+8MB"
       }
@@ -7249,7 +6874,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+8MB"
       }
@@ -7265,7 +6889,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "32+8MB"
       }
@@ -7281,7 +6904,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "96+8MB"
       }
@@ -7297,7 +6919,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "96+8MB"
       }
@@ -7313,7 +6934,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+6MB"
       }
@@ -7329,7 +6949,6 @@ export const chipData = {
         "核心/线程": "10 核 10 线程",
         "接口": "LGA 1851",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "24+22MB"
       }
@@ -7345,7 +6964,6 @@ export const chipData = {
         "核心/线程": "10-14 核混合架构（按原图型号核对）",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "20+9.5MB"
       }
@@ -7361,7 +6979,6 @@ export const chipData = {
         "核心/线程": "10-14 核混合架构（按原图型号核对）",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "24+9.5MB"
       }
@@ -7377,7 +6994,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+6MB"
       }
@@ -7393,7 +7009,6 @@ export const chipData = {
         "核心/线程": "见原图规格表",
         "接口": "LGA 1200",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "20+2.5MB"
       }
@@ -7409,7 +7024,6 @@ export const chipData = {
         "核心/线程": "10-14 核混合架构（按原图型号核对）",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "24+9.5MB"
       }
@@ -7425,7 +7039,6 @@ export const chipData = {
         "核心/线程": "10-14 核混合架构（按原图型号核对）",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "20+9.5MB"
       }
@@ -7441,7 +7054,6 @@ export const chipData = {
         "核心/线程": "10-14 核混合架构（按原图型号核对）",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "20+9.5MB"
       }
@@ -7457,7 +7069,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+6MB"
       }
@@ -7473,7 +7084,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+6MB"
       }
@@ -7489,7 +7099,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "32+4MB"
       }
@@ -7505,7 +7114,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "32+4MB"
       }
@@ -7521,7 +7129,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "LGA 1200",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "16+4MB"
       }
@@ -7537,7 +7144,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "32+6MB"
       }
@@ -7553,7 +7159,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+4MB"
       }
@@ -7569,7 +7174,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "32+6MB"
       }
@@ -7585,7 +7189,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "LGA 1200",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "16+4MB"
       }
@@ -7601,7 +7204,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "96+4MB"
       }
@@ -7617,7 +7219,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "96+4MB"
       }
@@ -7633,7 +7234,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+6MB"
       }
@@ -7649,7 +7249,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM5",
         "内存支持": "DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+6MB"
       }
@@ -7665,7 +7264,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+4MB"
       }
@@ -7681,7 +7279,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "96+4MB"
       }
@@ -7697,7 +7294,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "120W / 105W（按具体型号核对）",
         "三级+二级缓存": "96+4MB"
       }
@@ -7713,7 +7309,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "LGA 1200",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W",
         "三级+二级缓存": "16+2MB"
       }
@@ -7729,7 +7324,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+4MB"
       }
@@ -7745,7 +7339,6 @@ export const chipData = {
         "核心/线程": "8 核 16 线程",
         "接口": "LGA 1151",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "95W",
         "三级+二级缓存": "16+2MB"
       }
@@ -7761,7 +7354,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "20+7.5MB"
       }
@@ -7777,7 +7369,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "18+7.5MB"
       }
@@ -7793,7 +7384,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+3MB"
       }
@@ -7809,7 +7399,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "LGA 1200",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "12+3MB"
       }
@@ -7825,7 +7414,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "16+3MB"
       }
@@ -7841,7 +7429,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "16+3MB"
       }
@@ -7857,7 +7444,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+3MB"
       }
@@ -7873,7 +7459,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "16+3MB"
       }
@@ -7889,7 +7474,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "16+3MB"
       }
@@ -7905,7 +7489,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "LGA 1200",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "12+1.5MB"
       }
@@ -7921,7 +7504,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "96+3MB"
       }
@@ -7937,7 +7519,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "105W",
         "三级+二级缓存": "96+3MB"
       }
@@ -7953,7 +7534,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+3MB"
       }
@@ -7969,7 +7549,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "LGA 1200",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "125W"
       }
     },
@@ -7984,7 +7563,6 @@ export const chipData = {
         "核心/线程": "8 核 8 线程",
         "接口": "LGA 1151",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "95W",
         "三级+二级缓存": "12+2MB"
       }
@@ -8000,7 +7578,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "32+3MB"
       }
@@ -8016,7 +7593,6 @@ export const chipData = {
         "核心/线程": "4 核 8 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "58W",
         "三级+二级缓存": "12+5MB"
       }
@@ -8032,7 +7608,6 @@ export const chipData = {
         "核心/线程": "4 核 8 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "58W",
         "三级+二级缓存": "12+5MB"
       }
@@ -8048,7 +7623,6 @@ export const chipData = {
         "核心/线程": "4 核 8 线程",
         "接口": "LGA 1700",
         "内存支持": "DDR4 / DDR5",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "58W",
         "三级+二级缓存": "12+5MB"
       }
@@ -8064,7 +7638,6 @@ export const chipData = {
         "核心/线程": "6 核 12 线程",
         "接口": "LGA 1200",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "12+1.5MB"
       }
@@ -8080,7 +7653,6 @@ export const chipData = {
         "核心/线程": "6 核 6 线程",
         "接口": "LGA 1151",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "95W",
         "三级+二级缓存": "9+1.5MB"
       }
@@ -8096,7 +7668,6 @@ export const chipData = {
         "核心/线程": "6 核 6 线程",
         "接口": "LGA 1151",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "9+1.5MB"
       }
@@ -8112,7 +7683,6 @@ export const chipData = {
         "核心/线程": "4 核 8 线程",
         "接口": "AM4",
         "内存支持": "DDR4",
-        "规格来源": "台式CPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "TDP 功耗": "65W",
         "三级+二级缓存": "16+2MB"
       }
@@ -8129,7 +7699,6 @@ export const chipData = {
         "架构/核心代号": "GB202",
         "显存规格": "32GB GDDR7",
         "TDP 功耗": "575W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "21760",
         "显存位宽/速率": "512bit / 28Gbps"
       }
@@ -8144,7 +7713,6 @@ export const chipData = {
         "架构/核心代号": "GB202",
         "显存规格": "24GB GDDR7",
         "TDP 功耗": "575W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "21760",
         "显存位宽/速率": "384bit / 21-28Gbps"
       }
@@ -8159,7 +7727,6 @@ export const chipData = {
         "架构/核心代号": "AD102",
         "显存规格": "24GB GDDR6X",
         "TDP 功耗": "450W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "16384",
         "显存位宽/速率": "384bit / 21-28Gbps"
       }
@@ -8174,7 +7741,6 @@ export const chipData = {
         "架构/核心代号": "AD102",
         "显存规格": "24GB GDDR6X",
         "TDP 功耗": "425W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "14592",
         "显存位宽/速率": "384bit / 21-28Gbps"
       }
@@ -8189,7 +7755,6 @@ export const chipData = {
         "架构/核心代号": "GB203 / GB205",
         "显存规格": "16GB",
         "TDP 功耗": "360W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "10752",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8204,7 +7769,6 @@ export const chipData = {
         "架构/核心代号": "Navi 31",
         "显存规格": "24GB GDDR6",
         "TDP 功耗": "355W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "6144",
         "显存位宽/速率": "384bit / 20Gbps"
       }
@@ -8219,7 +7783,6 @@ export const chipData = {
         "架构/核心代号": "Navi 48",
         "显存规格": "12GB",
         "TDP 功耗": "304W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4096",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8234,7 +7797,6 @@ export const chipData = {
         "架构/核心代号": "AD103",
         "显存规格": "16GB",
         "TDP 功耗": "304W / 320W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "10240",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8249,7 +7811,6 @@ export const chipData = {
         "架构/核心代号": "AD103",
         "显存规格": "16GB",
         "TDP 功耗": "304W / 320W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "9728",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8264,7 +7825,6 @@ export const chipData = {
         "架构/核心代号": "Navi 31",
         "显存规格": "20GB GDDR6",
         "TDP 功耗": "315W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "5376",
         "显存位宽/速率": "384bit / 20Gbps"
       }
@@ -8279,7 +7839,6 @@ export const chipData = {
         "架构/核心代号": "GB203 / GB205",
         "显存规格": "12GB",
         "TDP 功耗": "300W / 350W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "8960",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8294,7 +7853,6 @@ export const chipData = {
         "架构/核心代号": "Navi 48",
         "显存规格": "12GB",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3584",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8309,7 +7867,6 @@ export const chipData = {
         "架构/核心代号": "AD104",
         "显存规格": "16GB",
         "TDP 功耗": "285W / 290W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "8448",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8324,7 +7881,6 @@ export const chipData = {
         "架构/核心代号": "AD104",
         "显存规格": "12GB",
         "TDP 功耗": "285W / 290W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "7680",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -8339,7 +7895,6 @@ export const chipData = {
         "架构/核心代号": "GA102",
         "显存规格": "24GB GDDR6X",
         "TDP 功耗": "450W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "10752",
         "显存位宽/速率": "384bit / 21-28Gbps"
       }
@@ -8354,7 +7909,6 @@ export const chipData = {
         "架构/核心代号": "GB203 / GB205",
         "显存规格": "见原图规格表",
         "TDP 功耗": "250W / 300W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "6144"
       }
     },
@@ -8368,7 +7922,6 @@ export const chipData = {
         "架构/核心代号": "Navi 21",
         "显存规格": "见原图规格表",
         "TDP 功耗": "335W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "5120",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8383,7 +7936,6 @@ export const chipData = {
         "架构/核心代号": "Navi 48",
         "显存规格": "见原图规格表",
         "TDP 功耗": "220W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3072",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8398,7 +7950,6 @@ export const chipData = {
         "架构/核心代号": "AD104",
         "显存规格": "12GB",
         "TDP 功耗": "220W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "7168",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8413,7 +7964,6 @@ export const chipData = {
         "架构/核心代号": "Navi 31",
         "显存规格": "16GB",
         "TDP 功耗": "260W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "5120",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8428,7 +7978,6 @@ export const chipData = {
         "架构/核心代号": "Navi 21",
         "显存规格": "16GB",
         "TDP 功耗": "300W / 350W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "5120",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8443,7 +7992,6 @@ export const chipData = {
         "架构/核心代号": "GA102",
         "显存规格": "24GB GDDR6X",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "10496",
         "显存位宽/速率": "384bit / 21-28Gbps"
       }
@@ -8458,7 +8006,6 @@ export const chipData = {
         "架构/核心代号": "Navi 32",
         "显存规格": "16GB",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3840",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8473,7 +8020,6 @@ export const chipData = {
         "架构/核心代号": "Navi 21",
         "显存规格": "16GB",
         "TDP 功耗": "300W / 350W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4608",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8488,7 +8034,6 @@ export const chipData = {
         "架构/核心代号": "GA102",
         "显存规格": "见原图规格表",
         "TDP 功耗": "300W / 350W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "10240",
         "显存位宽/速率": "384bit / 21-28Gbps"
       }
@@ -8503,7 +8048,6 @@ export const chipData = {
         "架构/核心代号": "GA102",
         "显存规格": "12GB（按原图显存规格列核对）",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "8960"
       }
     },
@@ -8517,7 +8061,6 @@ export const chipData = {
         "架构/核心代号": "Navi 21",
         "显存规格": "16GB",
         "TDP 功耗": "300W / 350W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "5120",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8532,7 +8075,6 @@ export const chipData = {
         "架构/核心代号": "AD104",
         "显存规格": "12GB",
         "TDP 功耗": "200W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "5888",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -8547,7 +8089,6 @@ export const chipData = {
         "架构/核心代号": "Navi 21",
         "显存规格": "16GB",
         "TDP 功耗": "300W / 350W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4608",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8562,7 +8103,6 @@ export const chipData = {
         "架构/核心代号": "GA102",
         "显存规格": "10GB（按原图显存规格列核对）",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "8704",
         "显存位宽/速率": "320bit / 19Gbps"
       }
@@ -8577,7 +8117,6 @@ export const chipData = {
         "架构/核心代号": "Navi 32",
         "显存规格": "见原图规格表",
         "TDP 功耗": "245W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3456",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -8592,7 +8131,6 @@ export const chipData = {
         "架构/核心代号": "Navi 21",
         "显存规格": "16GB",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3840",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8607,7 +8145,6 @@ export const chipData = {
         "架构/核心代号": "GB206",
         "显存规格": "16GB（按原图显存规格列核对）",
         "TDP 功耗": "180W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4608",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -8622,7 +8159,6 @@ export const chipData = {
         "架构/核心代号": "Navi 44",
         "显存规格": "16GB（按原图显存规格列核对）",
         "TDP 功耗": "160W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2048",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -8637,7 +8173,6 @@ export const chipData = {
         "架构/核心代号": "Navi 44",
         "显存规格": "8GB（按原图显存规格列核对）",
         "TDP 功耗": "150W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2048",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -8652,7 +8187,6 @@ export const chipData = {
         "架构/核心代号": "GB206",
         "显存规格": "8GB（按原图显存规格列核对）",
         "TDP 功耗": "180W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4608",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -8667,7 +8201,6 @@ export const chipData = {
         "架构/核心代号": "TU102",
         "显存规格": "8GB",
         "TDP 功耗": "260W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4352",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8682,7 +8215,6 @@ export const chipData = {
         "架构/核心代号": "Battlemage / BMG",
         "显存规格": "12GB",
         "TDP 功耗": "190W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2560",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8697,7 +8229,6 @@ export const chipData = {
         "架构/核心代号": "Navi 21",
         "显存规格": "16GB",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3840",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8712,7 +8243,6 @@ export const chipData = {
         "架构/核心代号": "GA104",
         "显存规格": "8GB",
         "TDP 功耗": "285W / 290W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "6144",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8727,7 +8257,6 @@ export const chipData = {
         "架构/核心代号": "TU102",
         "显存规格": "8GB",
         "TDP 功耗": "260W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4352",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8742,7 +8271,6 @@ export const chipData = {
         "架构/核心代号": "GB206",
         "显存规格": "见原图规格表",
         "TDP 功耗": "145W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3840",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -8757,7 +8285,6 @@ export const chipData = {
         "架构/核心代号": "GA104",
         "显存规格": "8GB",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "5888",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8772,7 +8299,6 @@ export const chipData = {
         "架构/核心代号": "Alchemist / ACM",
         "显存规格": "8GB（按原图显存规格列核对）",
         "TDP 功耗": "225W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4096",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8787,7 +8313,6 @@ export const chipData = {
         "架构/核心代号": "Alchemist / ACM",
         "显存规格": "16GB（按原图显存规格列核对）",
         "TDP 功耗": "225W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4096",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8802,7 +8327,6 @@ export const chipData = {
         "架构/核心代号": "AD106 / AD107",
         "显存规格": "16GB（按原图显存规格列核对）",
         "TDP 功耗": "165W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4352",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -8817,7 +8341,6 @@ export const chipData = {
         "架构/核心代号": "Navi 22 / Navi 23",
         "显存规格": "12GB",
         "TDP 功耗": "250W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2560",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -8832,7 +8355,6 @@ export const chipData = {
         "架构/核心代号": "AD106 / AD107",
         "显存规格": "8GB（按原图显存规格列核对）",
         "TDP 功耗": "160W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4352",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -8847,7 +8369,6 @@ export const chipData = {
         "架构/核心代号": "Navi 22 / Navi 23",
         "显存规格": "12GB（按原图显存规格列核对）",
         "TDP 功耗": "230W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2560",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -8862,7 +8383,6 @@ export const chipData = {
         "架构/核心代号": "Navi 22 / Navi 23",
         "显存规格": "12GB",
         "TDP 功耗": "230W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2560",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -8877,7 +8397,6 @@ export const chipData = {
         "架构/核心代号": "Alchemist / ACM",
         "显存规格": "8GB",
         "TDP 功耗": "225W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3584",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8892,7 +8411,6 @@ export const chipData = {
         "架构/核心代号": "Battlemage / BMG",
         "显存规格": "10GB",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2304",
         "显存位宽/速率": "160bit / 19Gbps"
       }
@@ -8907,7 +8425,6 @@ export const chipData = {
         "架构/核心代号": "GA104",
         "显存规格": "8GB",
         "TDP 功耗": "225W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4864"
       }
     },
@@ -8921,7 +8438,6 @@ export const chipData = {
         "架构/核心代号": "Navi 22 / Navi 23",
         "显存规格": "12GB",
         "TDP 功耗": "230W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2560",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -8936,7 +8452,6 @@ export const chipData = {
         "架构/核心代号": "TU104 / TU106",
         "显存规格": "8GB",
         "TDP 功耗": "260W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3072",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -8951,7 +8466,6 @@ export const chipData = {
         "架构/核心代号": "GA104",
         "显存规格": "8GB",
         "TDP 功耗": "200W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "4864"
       }
     },
@@ -8965,7 +8479,6 @@ export const chipData = {
         "架构/核心代号": "见原图规格表",
         "显存规格": "见原图规格表",
         "TDP 功耗": "170W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2048"
       }
     },
@@ -8979,7 +8492,6 @@ export const chipData = {
         "架构/核心代号": "Navi 22 / Navi 23",
         "显存规格": "10GB（按原图显存规格列核对）",
         "TDP 功耗": "170W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2304",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -8994,7 +8506,6 @@ export const chipData = {
         "架构/核心代号": "TU104 / TU106",
         "显存规格": "8GB",
         "TDP 功耗": "225W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2944",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -9009,7 +8520,6 @@ export const chipData = {
         "架构/核心代号": "见原图规格表",
         "显存规格": "8GB",
         "TDP 功耗": "165W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2048",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -9024,7 +8534,6 @@ export const chipData = {
         "架构/核心代号": "AD106 / AD107",
         "显存规格": "8GB",
         "TDP 功耗": "115W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3072",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -9039,7 +8548,6 @@ export const chipData = {
         "架构/核心代号": "TU104 / TU106",
         "显存规格": "8GB",
         "TDP 功耗": "215W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2560",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -9054,7 +8562,6 @@ export const chipData = {
         "架构/核心代号": "Blackwell / GB 系列",
         "显存规格": "见原图规格表",
         "TDP 功耗": "130W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2560"
       }
     },
@@ -9068,7 +8575,6 @@ export const chipData = {
         "架构/核心代号": "Alchemist / ACM",
         "显存规格": "8GB",
         "TDP 功耗": "185W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3072",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -9083,7 +8589,6 @@ export const chipData = {
         "架构/核心代号": "GP104",
         "显存规格": "8GB",
         "TDP 功耗": "250W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3584",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -9098,7 +8603,6 @@ export const chipData = {
         "架构/核心代号": "Navi 22 / Navi 23",
         "显存规格": "8GB",
         "TDP 功耗": "180W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2048",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -9113,7 +8617,6 @@ export const chipData = {
         "架构/核心代号": "Navi 10",
         "显存规格": "8GB",
         "TDP 功耗": "225W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2560",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -9128,7 +8631,6 @@ export const chipData = {
         "架构/核心代号": "Navi 22 / Navi 23",
         "显存规格": "8GB",
         "TDP 功耗": "160W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2048",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -9143,7 +8645,6 @@ export const chipData = {
         "架构/核心代号": "GA106",
         "显存规格": "12GB（按原图显存规格列核对）",
         "TDP 功耗": "170W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3584",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -9158,7 +8659,6 @@ export const chipData = {
         "架构/核心代号": "TU104 / TU106",
         "显存规格": "8GB",
         "TDP 功耗": "185W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2304"
       }
     },
@@ -9172,7 +8672,6 @@ export const chipData = {
         "架构/核心代号": "Navi 10",
         "显存规格": "8GB",
         "TDP 功耗": "225W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2560",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -9187,7 +8686,6 @@ export const chipData = {
         "架构/核心代号": "TU104 / TU106",
         "显存规格": "6GB",
         "TDP 功耗": "175W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2176",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -9202,7 +8700,6 @@ export const chipData = {
         "架构/核心代号": "TU104 / TU106",
         "显存规格": "6GB",
         "TDP 功耗": "160W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "1920",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -9217,7 +8714,6 @@ export const chipData = {
         "架构/核心代号": "GP104",
         "显存规格": "8GB",
         "TDP 功耗": "180W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2560"
       }
     },
@@ -9231,7 +8727,6 @@ export const chipData = {
         "架构/核心代号": "GA106",
         "显存规格": "8GB（按原图显存规格列核对）",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "3584"
       }
     },
@@ -9245,7 +8740,6 @@ export const chipData = {
         "架构/核心代号": "GP104",
         "显存规格": "8GB",
         "TDP 功耗": "180W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2432",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -9260,7 +8754,6 @@ export const chipData = {
         "架构/核心代号": "TU116 / TU117",
         "显存规格": "6GB",
         "TDP 功耗": "120W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "1536",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -9275,7 +8768,6 @@ export const chipData = {
         "架构/核心代号": "GP104",
         "显存规格": "8GB",
         "TDP 功耗": "150W / 107W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "1920",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -9290,7 +8782,6 @@ export const chipData = {
         "架构/核心代号": "GA106",
         "显存规格": "8GB",
         "TDP 功耗": "130W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2560",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -9305,7 +8796,6 @@ export const chipData = {
         "架构/核心代号": "TU116 / TU117",
         "显存规格": "6GB",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "1408",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -9320,7 +8810,6 @@ export const chipData = {
         "架构/核心代号": "TU116 / TU117",
         "显存规格": "6GB",
         "TDP 功耗": "120W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "1408",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -9335,7 +8824,6 @@ export const chipData = {
         "架构/核心代号": "Navi 24",
         "显存规格": "见原图规格表",
         "TDP 功耗": "150W / 107W（按具体型号核对）",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "1024",
         "显存位宽/速率": "64bit / 18Gbps"
       }
@@ -9350,7 +8838,6 @@ export const chipData = {
         "架构/核心代号": "Alchemist / ACM",
         "显存规格": "6GB",
         "TDP 功耗": "见原图规格表",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "1024",
         "显存位宽/速率": "96bit / 15.5Gbps"
       }
@@ -9365,7 +8852,6 @@ export const chipData = {
         "架构/核心代号": "TU116 / TU117",
         "显存规格": "4GB",
         "TDP 功耗": "100W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "1280",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -9380,7 +8866,6 @@ export const chipData = {
         "架构/核心代号": "Polaris 20 / 30",
         "显存规格": "8GB",
         "TDP 功耗": "225W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2304",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -9395,7 +8880,6 @@ export const chipData = {
         "架构/核心代号": "Polaris 20 / 30",
         "显存规格": "8GB",
         "TDP 功耗": "185W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2304",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -9410,7 +8894,6 @@ export const chipData = {
         "架构/核心代号": "GP106",
         "显存规格": "6GB",
         "TDP 功耗": "120W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "1280",
         "显存位宽/速率": "192bit（速率见原图）"
       }
@@ -9425,7 +8908,6 @@ export const chipData = {
         "架构/核心代号": "Polaris 20 / 30",
         "显存规格": "8GB",
         "TDP 功耗": "150W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "2048",
         "显存位宽/速率": "256bit（速率见原图）"
       }
@@ -9440,7 +8922,6 @@ export const chipData = {
         "架构/核心代号": "TU116 / TU117",
         "显存规格": "4GB",
         "TDP 功耗": "75W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "896",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -9455,7 +8936,6 @@ export const chipData = {
         "架构/核心代号": "GP107",
         "显存规格": "4GB",
         "TDP 功耗": "75W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "768",
         "显存位宽/速率": "128bit（速率见原图）"
       }
@@ -9470,7 +8950,6 @@ export const chipData = {
         "架构/核心代号": "GP107",
         "显存规格": "2GB",
         "TDP 功耗": "75W",
-        "规格来源": "台式GPU.jpg（B 站 UP 主：硬核搞机宅，2026-08-01）",
         "流处理器 / CUDA": "640",
         "显存位宽/速率": "128bit（速率见原图）"
       }

@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { type KeyboardEvent, useMemo, useState } from "react";
 import { brandColors, chipData, type CurveSeries, type RankingItem } from "./chipData";
+import { laptopGpuSpecs, mobileSpecOverrides, type SpecRecord } from "./specSupplements";
 
 type CategoryId =
   | "mobile-cpu-performance"
@@ -175,7 +176,7 @@ export function ChipRankApp() {
         const haystack = `${curve.brand} ${curve.model}`.toLowerCase();
         return matchesBrand && (!normalizedQuery || haystack.includes(normalizedQuery));
       })
-      .slice(0, 8);
+      .sort((a, b) => b.efficiency - a.efficiency);
   }, [activeCategory, brand, query]);
 
   const maxScore = Math.max(...visibleItems.map((item) => item.score), 1);
@@ -189,6 +190,22 @@ export function ChipRankApp() {
     setSortBy("score");
     setLimitMode("all");
     setSelectedItem(null);
+  };
+
+  const selectCurve = (curve: CurveSeries) => {
+    setSelectedItem({
+      brand: curve.brand,
+      model: curve.model,
+      score: curve.efficiency,
+      unit: activeCategory.unit,
+      extra: curve.peak,
+    });
+  };
+
+  const openRowFromKeyboard = (event: KeyboardEvent<HTMLTableRowElement>, item: RankingItem) => {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    event.preventDefault();
+    setSelectedItem(item);
   };
 
   return (
@@ -304,10 +321,6 @@ export function ChipRankApp() {
             <div className="source-note">
               <p>当前榜单</p>
               <h3>{activeCategory.summary}</h3>
-              <span>{activeCategory.source}</span>
-              {activeCategory.id.startsWith("desktop") ? (
-                <span>B 站 UP 主：硬核搞机宅；原图已保留在页面底部。</span>
-              ) : null}
             </div>
 
             <div className="brand-legend" aria-label="厂家颜色">
@@ -334,7 +347,14 @@ export function ChipRankApp() {
               </thead>
               <tbody>
                 {visibleItems.slice(0, 12).map((item) => (
-                  <tr key={`${activeCategory.id}-${item.brand}-${item.model}`}>
+                  <tr
+                    aria-label={`查看 ${item.model} 规格`}
+                    key={`${activeCategory.id}-${item.brand}-${item.model}`}
+                    onClick={() => setSelectedItem(item)}
+                    onKeyDown={(event) => openRowFromKeyboard(event, item)}
+                    role="button"
+                    tabIndex={0}
+                  >
                     <td>{item.model}</td>
                     <td>{item.brand}</td>
                     <td>{formatNumber(item.score)}</td>
@@ -342,76 +362,19 @@ export function ChipRankApp() {
                 ))}
               </tbody>
             </table>
-
-            <div className="detail-hint">
-              <p>规格二级界面</p>
-              <span>点击任一条排行或下方表格中的“规格”按钮查看芯片资料卡。</span>
-            </div>
           </aside>
-        </section>
-
-        <section className="table-section">
-          <div className="section-heading">
-            <div>
-              <p>完整表格</p>
-              <h2>{activeCategory.label} 明细</h2>
-            </div>
-            <span>{visibleItems.length} / {sortedItems.length} 条</span>
-          </div>
-          <div className="full-table-wrap">
-            <table className="full-rank-table">
-              <thead>
-                <tr>
-                  <th>排名</th>
-                  <th>型号</th>
-                  <th>厂家</th>
-                  <th>分数</th>
-                  <th>单位</th>
-                  <th>规格</th>
-                </tr>
-              </thead>
-              <tbody>
-                {visibleItems.map((item, index) => (
-                  <tr key={`full-${activeCategory.id}-${item.brand}-${item.model}-${index}`}>
-                    <td>{index + 1}</td>
-                    <td>{item.model}</td>
-                    <td>
-                      <span className="brand-dot" style={{ background: getColor(item.brand) }} />
-                      {item.brand}
-                    </td>
-                    <td>{formatNumber(item.score)}</td>
-                    <td>{item.unit}</td>
-                    <td>
-                      <button className="spec-link" onClick={() => setSelectedItem(item)} type="button">
-                        规格
-                      </button>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
         </section>
 
         {activeCategory.curves ? (
           <section className="curve-section">
             <div className="section-heading">
               <div>
-                <p>能效曲线</p>
+                <p>能效对比</p>
                 <h2>{activeCategory.axisLabel}</h2>
               </div>
-              <span>左上更好</span>
+              <span>分/W 越高越好</span>
             </div>
-            <CurveChart curves={filteredCurves} />
-            <div className="curve-legend">
-              {filteredCurves.map((curve) => (
-                <span key={`${curve.brand}-${curve.model}`}>
-                  <i style={{ background: getColor(curve.brand) }} />
-                  {curve.model}
-                  <b>{formatNumber(curve.efficiency)} 分/W</b>
-                </span>
-              ))}
-            </div>
+            <EfficiencyChart curves={filteredCurves} onSelect={selectCurve} />
           </section>
         ) : null}
 
@@ -420,8 +383,9 @@ export function ChipRankApp() {
             <p>数据来源</p>
             <span>
               SOCPK（socpk.com）公开榜单与功耗曲线；台式 CPU、台式 GPU 榜单来自 B 站 UP 主“硬核搞机宅”的
-              台式CPU.jpg、台式GPU.jpg。手机 SoC 规格补充来自硬件性能排行榜（top.atechyun.com/soc）；能效曲线由 SVG 坐标近似换算。
-              规格资料卡中“待核对”表示当前来源未提供可稳定抽取字段。
+              台式CPU.jpg、台式GPU.jpg。手机 SoC 规格参考硬件性能排行榜（top.atechyun.com/soc，2026-08-05）、
+              Apple、Samsung、MediaTek、Qualcomm 等公开规格资料；笔记本显卡规格参考 NVIDIA、AMD 与 Notebookcheck
+              公开规格资料。能效数据由 SOCPK 图表坐标近似换算，规格资料卡中“待核对”表示当前来源未提供可稳定抽取字段。
             </span>
           </div>
           <div className="source-images">
@@ -442,42 +406,62 @@ export function ChipRankApp() {
   );
 }
 
-function CurveChart({ curves }: { curves: readonly CurveSeries[] }) {
-  const width = 720;
-  const height = 320;
-  const padding = { top: 22, right: 28, bottom: 42, left: 58 };
-  const xMax = Math.max(...curves.flatMap((curve) => curve.points.map((point) => point.x)), 1);
-  const yMax = Math.max(...curves.flatMap((curve) => curve.points.map((point) => point.y)), 1);
-  const plotWidth = width - padding.left - padding.right;
-  const plotHeight = height - padding.top - padding.bottom;
+function EfficiencyChart({
+  curves,
+  onSelect,
+}: {
+  curves: readonly CurveSeries[];
+  onSelect: (curve: CurveSeries) => void;
+}) {
+  if (!curves.length) {
+    return <div className="efficiency-empty">暂无符合筛选的能效数据</div>;
+  }
 
-  const scaleX = (value: number) => padding.left + (value / xMax) * plotWidth;
-  const scaleY = (value: number) => padding.top + plotHeight - (value / yMax) * plotHeight;
+  const maxEfficiency = Math.max(...curves.map((curve) => curve.efficiency), 1);
 
   return (
-    <svg className="curve-chart" role="img" viewBox={`0 0 ${width} ${height}`}>
-      <title>功耗与性能曲线</title>
-      {[0, 0.25, 0.5, 0.75, 1].map((tick) => (
-        <g key={`grid-${tick}`}>
-          <line className="grid-line" x1={padding.left} x2={width - padding.right} y1={padding.top + tick * plotHeight} y2={padding.top + tick * plotHeight} />
-          <line className="grid-line" x1={padding.left + tick * plotWidth} x2={padding.left + tick * plotWidth} y1={padding.top} y2={height - padding.bottom} />
-        </g>
-      ))}
-      <line className="axis-line" x1={padding.left} x2={width - padding.right} y1={height - padding.bottom} y2={height - padding.bottom} />
-      <line className="axis-line" x1={padding.left} x2={padding.left} y1={padding.top} y2={height - padding.bottom} />
-      <text className="axis-text" x={width - padding.right - 86} y={height - 12}>功耗 W</text>
-      <text className="axis-text" x={12} y={padding.top + 12}>性能分</text>
+    <div className="efficiency-chart" aria-label="能效对比排行">
+      <div className="efficiency-head" aria-hidden="true">
+        <span>排名 / 型号</span>
+        <span>能效</span>
+        <span>峰值</span>
+        <span>最佳功耗点</span>
+      </div>
       {curves.map((curve, index) => {
-        const pathData = curve.points.map((point, pointIndex) => `${pointIndex === 0 ? "M" : "L"} ${scaleX(point.x).toFixed(2)} ${scaleY(point.y).toFixed(2)}`).join(" ");
-        const last = curve.points[curve.points.length - 1];
+        const width = `${Math.max((curve.efficiency / maxEfficiency) * 100, 8)}%`;
         return (
-          <g key={`${curve.brand}-${curve.model}`}>
-            <path className="curve-path" d={pathData} style={{ stroke: getColor(curve.brand), opacity: 0.62 + index * 0.035 }} />
-            {last ? <circle cx={scaleX(last.x)} cy={scaleY(last.y)} fill={getColor(curve.brand)} r="4" /> : null}
-          </g>
+          <button
+            className="efficiency-row"
+            key={`${curve.brand}-${curve.model}`}
+            onClick={() => onSelect(curve)}
+            type="button"
+          >
+            <span className="efficiency-chip">{index + 1}</span>
+            <span className="efficiency-main">
+              <span className="efficiency-title">
+                <strong>{curve.model}</strong>
+                <i style={{ color: getColor(curve.brand) }}>{curve.brand}</i>
+              </span>
+              <span className="efficiency-track">
+                <span className="efficiency-fill" style={{ background: getColor(curve.brand), width }} />
+              </span>
+            </span>
+            <span className="efficiency-value">
+              <strong>{formatNumber(curve.efficiency)}</strong>
+              <small>分/W</small>
+            </span>
+            <span className="efficiency-value">
+              <strong>{formatNumber(curve.peak)}</strong>
+              <small>分</small>
+            </span>
+            <span className="efficiency-value">
+              <strong>{formatNumber(curve.sweetSpotPower)}</strong>
+              <small>W</small>
+            </span>
+          </button>
         );
       })}
-    </svg>
+    </div>
   );
 }
 
@@ -522,11 +506,8 @@ function buildSpecFields(category: Category, item: RankingItem) {
     { label: "厂家", value: item.brand },
     { label: "型号", value: item.model },
     { label: "榜单分数", value: `${formatNumber(item.score)} ${item.unit}` },
-    { label: "数据来源", value: category.source },
   ];
-  const structuredSpecs = item.specs
-    ? Object.entries(item.specs).map(([label, value]) => ({ label, value }))
-    : [];
+  const structuredSpecs = buildStructuredSpecFields(category, item);
 
   if (category.id === "desktop-cpu-performance") {
     return [
@@ -540,7 +521,6 @@ function buildSpecFields(category: Category, item: RankingItem) {
             { label: "内存支持", value: inferDesktopCpuMemory(item) },
             { label: "功耗/缓存/发布日期", value: "见原图规格表" },
           ]),
-      { label: "台式数据来源备注", value: "B 站 UP 主：硬核搞机宅；原始图片已在页面底部保留。" },
     ];
   }
 
@@ -554,17 +534,20 @@ function buildSpecFields(category: Category, item: RankingItem) {
             { label: "架构/核心代号", value: inferDesktopGpuArch(item) },
             { label: "显存/位宽/TDP", value: "见原图规格表" },
           ]),
-      { label: "台式数据来源备注", value: "B 站 UP 主：硬核搞机宅；原始图片已在页面底部保留。" },
     ];
   }
 
   if (category.id === "laptop-gpu-efficiency") {
     return [
       ...common,
-      { label: "平台类型", value: "笔记本 GPU" },
       { label: "峰值图形分", value: item.extra ? formatNumber(item.extra) : pending },
-      { label: "功耗曲线", value: "SOCPK SVG 曲线换算" },
-      { label: "显存/核心规格", value: pending },
+      { label: "最佳能效功耗点", value: getLaptopSweetSpot(item) },
+      ...(structuredSpecs.length
+        ? structuredSpecs
+        : [
+            { label: "平台类型", value: "笔记本 GPU" },
+            { label: "显存/核心规格", value: pending },
+          ]),
     ];
   }
 
@@ -580,6 +563,44 @@ function buildSpecFields(category: Category, item: RankingItem) {
           { label: "规格补全状态", value: "当前来源仅稳定提供排行分数和能效曲线，详细硬件规格待接入可核验规格表。" },
         ]),
   ];
+}
+
+function buildStructuredSpecFields(category: Category, item: RankingItem) {
+  const supplementalSpecs = getSupplementalSpecs(category, item);
+  const specs: Record<string, string> = {
+    ...(item.specs ?? {}),
+    ...(supplementalSpecs ?? {}),
+  };
+
+  return Object.entries(specs)
+    .filter(([label, value]) => value && !label.includes("来源"))
+    .map(([label, value]) => ({ label, value }));
+}
+
+function getSupplementalSpecs(category: Category, item: RankingItem): SpecRecord | undefined {
+  if (category.id === "laptop-gpu-efficiency") return laptopGpuSpecs[item.model];
+  if (category.id.startsWith("mobile")) return getMobileSpecs(item.model);
+  return undefined;
+}
+
+function getMobileSpecs(model: string): SpecRecord | undefined {
+  const rankedSpec = [
+    ...chipData.mobileCpuPerformance,
+    ...chipData.mobileCpuEfficiency,
+    ...chipData.mobileGpuPerformance,
+  ].find((item) => item.model === model)?.specs;
+  const override = mobileSpecOverrides[model];
+
+  if (!rankedSpec && !override) return undefined;
+  return {
+    ...(rankedSpec ?? {}),
+    ...(override ?? {}),
+  };
+}
+
+function getLaptopSweetSpot(item: RankingItem) {
+  const curve = chipData.laptopGpuCurves.find((series) => series.model === item.model);
+  return curve ? `${formatNumber(curve.sweetSpotPower)}W` : pending;
 }
 
 function inferDesktopCpuCores(item: RankingItem) {
