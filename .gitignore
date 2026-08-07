@@ -31,6 +31,9 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# local Cloudflare D1 id used by deploy scripts
+/.openai/d1.json
+
 # vercel
 .vercel
 

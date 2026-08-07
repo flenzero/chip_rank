@@ -23,14 +23,46 @@ Worker deployment dry run:
 npm run deploy:dry-run
 ```
 
-Production Worker deployment:
+First-time production Worker deployment (binds custom domain):
 
 ```bash
 npm run deploy
 ```
 
-The production script builds the site, then deploys the generated Cloudflare
-Worker as `chiprank` with the custom domain `chiprank.18181788.xyz`.
+Update an already-deployed Worker (no domain rebinding):
+
+```bash
+npm run update
+```
+
+Dry-run the update path:
+
+```bash
+npm run update:dry-run
+```
+
+The production `deploy` script builds the site, then deploys the generated
+Cloudflare Worker as `chiprank` with the custom domain `chiprank.18181788.xyz`.
+Use `update` for later releases after the domain is already attached.
+
+Both scripts disable `workers.dev` publishing so Wrangler will not prompt you to
+register a `*.workers.dev` subdomain.
+
+## Page views
+
+Homepage opens are recorded in Cloudflare D1 (same IP counts once per 30 minutes).
+
+View stats at `/admin/views` (password: `qiu`).
+
+First-time D1 setup before production deploy:
+
+```bash
+npx wrangler d1 create chiprank
+# copy the database_id into .openai/d1.json (see .openai/d1.json.example)
+npm run update
+```
+
+Local/dev uses the Miniflare D1 binding automatically when `.openai/hosting.json` has `"d1": "DB"`.
 
 ## Data Sources
 

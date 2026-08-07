@@ -42,6 +42,10 @@ test("server-renders the ChipRank workspace", async () => {
   assert.match(html, /aria-label="查看 .* 规格"/);
   assert.match(html, /数据来源/);
   assert.match(html, /硬核搞机宅/);
+  assert.match(html, /本站数据整理与展示/);
+  assert.match(html, /mailto:man@18181788\.xyz/);
+  assert.match(html, /v0\.1/);
+  assert.match(html, /更新日期 2026-08-07/);
   assert.doesNotMatch(html, /codex-preview|SkeletonPreview|react-loading-skeleton/i);
 });
 
@@ -50,6 +54,16 @@ test("keeps generated data and source images available", async () => {
   assert.match(data, /骁龙 8 Elite Gen5/);
   assert.match(data, /"CPU 组成": "8\(2\+6\)"/);
   assert.match(data, /"GPU": "Adreno 840"/);
+  assert.match(data, /"i9-13900K\/KF"/);
+  assert.match(data, /"大核\/小核睿频": "5\.8GHz \/ 4\.3GHz"/);
+  assert.match(data, /"i9-14900K\/KF"/);
+  assert.match(data, /"大核\/小核睿频": "6\.0GHz \/ 4\.4GHz"/);
+  const gpuCurveBlock = data.slice(data.indexOf('"mobileGpuCurves"'), data.indexOf('"laptopGpuCurves"'));
+  const gpuCurveModels = gpuCurveBlock.match(/"model": "/g) ?? [];
+  assert.ok(gpuCurveModels.length >= 30, `expected >=30 mobile GPU efficiency curves, got ${gpuCurveModels.length}`);
+  assert.match(gpuCurveBlock, /天玑 8400-MAX/);
+  assert.match(gpuCurveBlock, /麒麟 9020/);
+  assert.match(gpuCurveBlock, /Tensor G4/);
   assert.match(data, /RTX 5090D/);
   assert.match(data, /Arc B570/);
   assert.match(data, /i5-9400F/);
@@ -76,12 +90,43 @@ test("keeps supplemental specs for mobile and laptop rankings", async () => {
   assert.doesNotMatch(specs, /来源/);
 });
 
-test("uses readable efficiency comparison instead of faux line curves", async () => {
+test("supports efficiency panes and interactive power curves", async () => {
   const source = await readFile(new URL("../app/ChipRankApp.tsx", import.meta.url), "utf8");
   assert.match(source, /function EfficiencyChart/);
-  assert.match(source, /能效对比/);
+  assert.match(source, /function CurveChart/);
+  assert.match(source, /能效/);
+  assert.match(source, /功耗图表/);
+  assert.match(source, /separateEfficiencyIndex/);
   assert.match(source, /峰值/);
   assert.match(source, /最佳功耗点/);
-  assert.doesNotMatch(source, /function CurveChart/);
-  assert.doesNotMatch(source, /curve-chart/);
+  assert.match(source, /useState<LimitMode>\("50"\)/);
+  assert.match(source, /curve-chart/);
+  assert.match(source, /curve-legend/);
+  assert.match(source, /curve-legend-row/);
+  assert.match(source, /onToggleGroup/);
+  assert.match(source, /showGpuLabel/);
+  assert.match(source, /formatRelativePercent/);
+  assert.match(source, /function BrandLegend/);
+  assert.doesNotMatch(source, /leader-line/);
+});
+
+test("keeps completed SOCPK mobile efficiency curves", async () => {
+  const data = await readFile(new URL("../app/chipData.ts", import.meta.url), "utf8");
+  const cpuBlock = data.slice(data.indexOf('"mobileCpuCurves"'), data.indexOf('"mobileGpuCurves"'));
+  const gpuBlock = data.slice(data.indexOf('"mobileGpuCurves"'), data.indexOf('"laptopGpuCurves"'));
+  const laptopBlock = data.slice(data.indexOf('"laptopGpuCurves"'));
+  const cpuModels = cpuBlock.match(/"model": "/g) ?? [];
+  const gpuModels = gpuBlock.match(/"model": "/g) ?? [];
+  const laptopModels = laptopBlock.match(/"model": "/g) ?? [];
+  assert.ok(cpuModels.length >= 30, `expected >=30 CPU GB6 curves, got ${cpuModels.length}`);
+  assert.ok(gpuModels.length >= 30, `expected >=30 GPU SNL curves, got ${gpuModels.length}`);
+  assert.ok(laptopModels.length >= 36, `expected >=36 laptop GPU curves, got ${laptopModels.length}`);
+  assert.match(cpuBlock, /天玑 8400-MAX/);
+  assert.match(cpuBlock, /麒麟 9020/);
+  assert.match(gpuBlock, /天玑 8400-MAX/);
+  assert.match(gpuBlock, /Tensor G4/);
+  assert.match(laptopBlock, /RTX 5050 Laptop/);
+  assert.match(laptopBlock, /RTX 3080 Ti Laptop/);
+  assert.match(laptopBlock, /RX 6600S/);
+  assert.match(laptopBlock, /MX550/);
 });

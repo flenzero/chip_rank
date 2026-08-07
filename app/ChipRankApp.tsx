@@ -1,8 +1,10 @@
 "use client";
 
-import { type KeyboardEvent, useMemo, useState } from "react";
+import { type KeyboardEvent, type MouseEvent, useEffect, useMemo, useState } from "react";
 import { brandColors, chipData, type CurveSeries, type RankingItem } from "./chipData";
 import { laptopGpuSpecs, mobileSpecOverrides, type SpecRecord } from "./specSupplements";
+
+type EfficiencyPane = "index" | "power" | "chart";
 
 type CategoryId =
   | "mobile-cpu-performance"
@@ -23,6 +25,8 @@ type Category = {
   curves?: readonly CurveSeries[];
   source: string;
   summary: string;
+  /** When true, ranking items differ from curve-derived 分/W and need a separate 能效 tab. */
+  separateEfficiencyIndex?: boolean;
 };
 
 type LimitMode = "all" | "25" | "50" | "100" | "150" | "200";
@@ -41,6 +45,25 @@ const curveRows = (
 
 const categories: Category[] = [
   {
+    id: "desktop-cpu-performance",
+    label: "台式机 CPU 性能",
+    eyebrow: "桌面 CPU",
+    unit: "CineBench R23 多核分",
+    items: chipData.desktopCpu,
+    source: "B 站 UP 主“硬核搞机宅”：台式CPU.jpg",
+    summary:
+      "以 CineBench R23 多核跑分为主，适合观察生产力多线程性能排行。本期已修正 i9-13900K 大核睿频为 5.8GHz、i9-14900K 大核睿频为 6.0GHz。",
+  },
+  {
+    id: "desktop-gpu-performance",
+    label: "台式机 GPU 性能",
+    eyebrow: "桌面 GPU",
+    unit: "3DMark Time Spy DX12 图形分",
+    items: chipData.desktopGpu,
+    source: "B 站 UP 主“硬核搞机宅”：台式GPU.jpg",
+    summary: "以 Time Spy DX12 图形分为主，适合横向比较桌面独显游戏图形性能。",
+  },
+  {
     id: "mobile-cpu-performance",
     label: "手机 CPU 性能",
     eyebrow: "移动端 CPU",
@@ -54,11 +77,12 @@ const categories: Category[] = [
     label: "手机 CPU 能效",
     eyebrow: "移动端 CPU",
     unit: "CPU 能效指数",
-    axisLabel: "Geekbench 6 单核分 / 主板功耗 W",
+    axisLabel: "Geekbench 6 多核分 / 主板功耗 W",
     items: chipData.mobileCpuEfficiency,
     curves: chipData.mobileCpuCurves,
-    source: "SOCPK 手机 CPU 能效榜与 Geekbench 6 功耗曲线",
-    summary: "能效指数用于快速排序，曲线展示不同功耗点下的性能爬升。",
+    separateEfficiencyIndex: true,
+    source: "SOCPK 手机 CPU 能效榜与 Geekbench 6 功耗曲线（socpk.com/cpucurve/gb6）",
+    summary: "能效指数用于快速排序；功耗与功耗图表来自 GB6 多核功耗曲线。",
   },
   {
     id: "mobile-gpu-performance",
@@ -77,8 +101,8 @@ const categories: Category[] = [
     axisLabel: "3DMark Steel Nomad Light 分数 / 主板功耗 W",
     items: curveRows(chipData.mobileGpuCurves, "平均分/W"),
     curves: chipData.mobileGpuCurves,
-    source: "SOCPK 手机 GPU 功耗曲线，另参考 3DMark WLE 峰值与稳定度数据",
-    summary: "由 SOCPK 曲线近似换算平均分/W，适合观察同一代旗舰在功耗墙前的斜率。",
+    source: "SOCPK 手机 GPU 能效曲线（socpk.com/gpucurve）",
+    summary: "能效与功耗图表同源，均来自 SNL 功耗曲线近似换算。",
   },
   {
     id: "laptop-gpu-efficiency",
@@ -88,26 +112,8 @@ const categories: Category[] = [
     axisLabel: "3DMark Time Spy 图形分 / GPU 功耗 W",
     items: curveRows(chipData.laptopGpuCurves, "平均分/W"),
     curves: chipData.laptopGpuCurves,
-    source: "SOCPK 笔记本显卡功耗曲线",
-    summary: "同一显卡在不同功耗释放下差异很大，曲线比单个 TDP 数字更有参考价值。",
-  },
-  {
-    id: "desktop-cpu-performance",
-    label: "台式机 CPU 性能",
-    eyebrow: "桌面 CPU",
-    unit: "CineBench R23 多核分",
-    items: chipData.desktopCpu,
-    source: "B 站 UP 主“硬核搞机宅”：台式CPU.jpg",
-    summary: "以 CineBench R23 多核跑分为主，适合观察生产力多线程性能排行。",
-  },
-  {
-    id: "desktop-gpu-performance",
-    label: "台式机 GPU 性能",
-    eyebrow: "桌面 GPU",
-    unit: "3DMark Time Spy DX12 图形分",
-    items: chipData.desktopGpu,
-    source: "B 站 UP 主“硬核搞机宅”：台式GPU.jpg",
-    summary: "以 Time Spy DX12 图形分为主，适合横向比较桌面独显游戏图形性能。",
+    source: "SOCPK 笔记本显卡功耗曲线（socpk.com/laptopgpucurve）",
+    summary: "能效与功耗图表同源，同一显卡在不同功耗释放下差异很大；部分旧型号在来源站仅有单点数据。",
   },
 ];
 
@@ -117,12 +123,92 @@ const sortOptions = [
   { value: "name", label: "型号" },
 ] as const;
 
+const limitOptions: { value: LimitMode; label: string }[] = [
+  { value: "25", label: "Top 25" },
+  { value: "50", label: "Top 50" },
+  { value: "100", label: "Top 100" },
+  { value: "150", label: "Top 150" },
+  { value: "200", label: "Top 200" },
+  { value: "all", label: "全部" },
+];
+
+const curvePalette = [
+  "#2f7f6f",
+  "#ee6b2f",
+  "#f0a22e",
+  "#7aa7d9",
+  "#d94747",
+  "#4bb7df",
+  "#68b84f",
+  "#9b5bb5",
+  "#d95c37",
+  "#51a7d9",
+  "#ff7a2f",
+  "#6c86c8",
+  "#c83d4a",
+  "#4c83d9",
+  "#8a9a4a",
+  "#b86b8a",
+];
+
 const getColor = (brand: string) => brandColors[brand] ?? "#7f8a96";
+
+const curveKey = (curve: Pick<CurveSeries, "brand" | "model">) => `${curve.brand}::${curve.model}`;
+
+const getCurveColor = (curve: CurveSeries, index: number) =>
+  curvePalette[index % curvePalette.length] ?? getColor(curve.brand);
 
 const formatNumber = (value: number) =>
   value >= 1000 ? Math.round(value).toLocaleString("zh-CN") : value.toFixed(value % 1 === 0 ? 0 : 1);
 
+const formatRelativePercent = (score: number, base: number) => {
+  if (!base) return "(—)";
+  const percent = (score / base) * 100;
+  const rounded = Math.round(percent * 10) / 10;
+  const text = Number.isInteger(rounded) ? rounded.toFixed(0) : rounded.toFixed(1);
+  return `(${text}%)`;
+};
+
+const applyLimit = <T,>(rows: readonly T[], limitMode: LimitMode) => {
+  if (limitMode === "all") return [...rows];
+  return rows.slice(0, Math.min(Number(limitMode), rows.length));
+};
+
+const getEfficiencyPanes = (category: Category): { id: EfficiencyPane; label: string }[] => {
+  if (!category.curves?.length) return [];
+  if (category.separateEfficiencyIndex) {
+    return [
+      { id: "index", label: "能效" },
+      { id: "power", label: "功耗" },
+      { id: "chart", label: "功耗图表" },
+    ];
+  }
+  return [
+    { id: "power", label: "能效" },
+    { id: "chart", label: "功耗图表" },
+  ];
+};
+
+const defaultEfficiencyPane = (category: Category): EfficiencyPane =>
+  category.separateEfficiencyIndex ? "index" : "power";
+
 const pending = "待核对";
+
+const brandLegendOrder = ["苹果", "高通", "联发科", "小米", "华为", "三星", "谷歌", "紫光", "NVIDIA", "AMD", "Intel"];
+
+const sortBrands = (brands: string[]) =>
+  [...brands].sort((a, b) => {
+    const ai = brandLegendOrder.indexOf(a);
+    const bi = brandLegendOrder.indexOf(b);
+    if (ai !== -1 || bi !== -1) return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
+    return a.localeCompare(b, "zh-CN");
+  });
+
+const getCurveGpuLabel = (model: string) => {
+  const gpu = getMobileSpecs(model)?.GPU?.trim();
+  if (!gpu || gpu === "-" || gpu === pending) return undefined;
+  return gpu;
+};
 
 const categoryLabelById: Record<CategoryId, string> = {
   "mobile-cpu-performance": "手机 CPU 性能",
@@ -135,14 +221,18 @@ const categoryLabelById: Record<CategoryId, string> = {
 };
 
 export function ChipRankApp() {
-  const [activeId, setActiveId] = useState<CategoryId>("mobile-cpu-performance");
+  const [activeId, setActiveId] = useState<CategoryId>("desktop-cpu-performance");
   const [query, setQuery] = useState("");
   const [brand, setBrand] = useState("全部");
   const [sortBy, setSortBy] = useState<(typeof sortOptions)[number]["value"]>("score");
-  const [limitMode, setLimitMode] = useState<LimitMode>("all");
+  const [limitMode, setLimitMode] = useState<LimitMode>("50");
+  const [efficiencyPane, setEfficiencyPane] = useState<EfficiencyPane>("index");
+  const [visibleCurveKeys, setVisibleCurveKeys] = useState<Set<string>>(() => new Set());
   const [selectedItem, setSelectedItem] = useState<RankingItem | null>(null);
 
   const activeCategory = categories.find((category) => category.id === activeId) ?? categories[0];
+  const efficiencyPanes = useMemo(() => getEfficiencyPanes(activeCategory), [activeCategory]);
+  const isEfficiencyWorkspace = efficiencyPanes.length > 0;
 
   const brands = useMemo(
     () => ["全部", ...Array.from(new Set(activeCategory.items.map((item) => item.brand))).sort()],
@@ -165,8 +255,7 @@ export function ChipRankApp() {
     return sorted;
   }, [activeCategory, brand, query, sortBy]);
 
-  const displayLimit = limitMode === "all" ? sortedItems.length : Math.min(Number(limitMode), sortedItems.length);
-  const visibleItems = sortedItems.slice(0, displayLimit);
+  const visibleItems = applyLimit(sortedItems, limitMode);
 
   const filteredCurves = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
@@ -179,17 +268,67 @@ export function ChipRankApp() {
       .sort((a, b) => b.efficiency - a.efficiency);
   }, [activeCategory, brand, query]);
 
-  const maxScore = Math.max(...visibleItems.map((item) => item.score), 1);
-  const leader = activeCategory.items.reduce((best, item) => (item.score > best.score ? item : best), activeCategory.items[0]);
+  const visibleCurves = useMemo(() => applyLimit(filteredCurves, limitMode), [filteredCurves, limitMode]);
+
+  useEffect(() => {
+    setVisibleCurveKeys(new Set(visibleCurves.map((curve) => curveKey(curve))));
+  }, [visibleCurves]);
+
+  useEffect(() => {
+    if (!efficiencyPanes.some((pane) => pane.id === efficiencyPane)) {
+      setEfficiencyPane(defaultEfficiencyPane(activeCategory));
+    }
+  }, [activeCategory, efficiencyPane, efficiencyPanes]);
+
+  const rankingItems =
+    isEfficiencyWorkspace && efficiencyPane !== "index"
+      ? visibleCurves.map((curve) => ({
+          brand: curve.brand,
+          model: curve.model,
+          score: curve.efficiency,
+          unit: "平均分/W",
+          extra: curve.peak,
+        }))
+      : visibleItems;
+
+  const maxScore = Math.max(...rankingItems.map((item) => item.score), 1);
   const dataBrands = Array.from(new Set(activeCategory.items.map((item) => item.brand)));
+  const displayCount =
+    isEfficiencyWorkspace && efficiencyPane !== "index" ? visibleCurves.length : visibleItems.length;
+  const totalCount =
+    isEfficiencyWorkspace && efficiencyPane !== "index"
+      ? filteredCurves.length
+      : sortedItems.length;
 
   const selectCategory = (id: CategoryId) => {
+    const next = categories.find((category) => category.id === id) ?? categories[0];
     setActiveId(id);
     setBrand("全部");
     setQuery("");
     setSortBy("score");
-    setLimitMode("all");
+    setLimitMode("50");
+    setEfficiencyPane(defaultEfficiencyPane(next));
     setSelectedItem(null);
+  };
+
+  const toggleCurveVisibility = (key: string) => {
+    setVisibleCurveKeys((current) => {
+      const next = new Set(current);
+      if (next.has(key)) next.delete(key);
+      else next.add(key);
+      return next;
+    });
+  };
+
+  const setCurveGroupVisibility = (keys: readonly string[], visible: boolean) => {
+    setVisibleCurveKeys((current) => {
+      const next = new Set(current);
+      for (const key of keys) {
+        if (visible) next.add(key);
+        else next.delete(key);
+      }
+      return next;
+    });
   };
 
   const selectCurve = (curve: CurveSeries) => {
@@ -197,7 +336,7 @@ export function ChipRankApp() {
       brand: curve.brand,
       model: curve.model,
       score: curve.efficiency,
-      unit: activeCategory.unit,
+      unit: "平均分/W",
       extra: curve.peak,
     });
   };
@@ -218,8 +357,8 @@ export function ChipRankApp() {
           </div>
           <div className="topbar-metrics" aria-label="当前数据概览">
             <span>{categories.length} 个榜单</span>
-            <span>{activeCategory.items.length} 条记录</span>
-            <span>显示 {visibleItems.length} 条</span>
+            <span>{totalCount} 条记录</span>
+            <span>显示 {displayCount} 条</span>
             <span>{dataBrands.length} 个厂家</span>
           </div>
         </header>
@@ -238,6 +377,16 @@ export function ChipRankApp() {
         </nav>
 
         <section className="control-strip" aria-label="筛选与排序">
+          <label>
+            <span>显示数量</span>
+            <select onChange={(event) => setLimitMode(event.target.value as LimitMode)} value={limitMode}>
+              {limitOptions.map((item) => (
+                <option key={item.value} value={item.value}>
+                  {item.label}
+                </option>
+              ))}
+            </select>
+          </label>
           <label>
             <span>搜索</span>
             <input
@@ -266,117 +415,122 @@ export function ChipRankApp() {
               ))}
             </select>
           </label>
-          <label>
-            <span>显示数量</span>
-            <select onChange={(event) => setLimitMode(event.target.value as LimitMode)} value={limitMode}>
-              <option value="all">全部</option>
-              <option value="25">Top 25</option>
-              <option value="50">Top 50</option>
-              <option value="100">Top 100</option>
-              <option value="150">Top 150</option>
-              <option value="200">Top 200</option>
-            </select>
-          </label>
         </section>
 
-        <section className="content-grid">
-          <div className="rank-panel">
+        {isEfficiencyWorkspace ? (
+          <section className="efficiency-workspace">
             <div className="section-heading">
               <div>
                 <p>{activeCategory.eyebrow}</p>
                 <h2>{activeCategory.label}</h2>
               </div>
-              <span>{activeCategory.unit}</span>
+              <span>
+                {efficiencyPane === "chart"
+                  ? activeCategory.axisLabel
+                  : efficiencyPane === "power"
+                    ? "平均分/W"
+                    : activeCategory.unit}
+              </span>
             </div>
 
-            <div className="leader-line">
-              <strong>{leader.model}</strong>
-              <span>{formatNumber(leader.score)}</span>
-            </div>
-
-            <div className="bar-list" aria-label={`${activeCategory.label}排行`}>
-              {visibleItems.map((item, index) => {
-                const width = `${Math.max((item.score / maxScore) * 100, 6)}%`;
-                return (
-                  <button className="bar-row" key={`${item.brand}-${item.model}-${index}`} onClick={() => setSelectedItem(item)} type="button">
-                    <div className="rank-index">{index + 1}</div>
-                    <div className="bar-copy">
-                      <div className="bar-title">
-                        <strong>{item.model}</strong>
-                        <span style={{ color: getColor(item.brand) }}>{item.brand}</span>
-                      </div>
-                      <div className="bar-track">
-                        <div className="bar-fill" style={{ background: getColor(item.brand), width }}>
-                          <span>{formatNumber(item.score)}</span>
-                        </div>
-                      </div>
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-
-          <aside className="side-panel">
-            <div className="source-note">
+            <div className="source-note efficiency-summary">
               <p>当前榜单</p>
               <h3>{activeCategory.summary}</h3>
             </div>
 
-            <div className="brand-legend" aria-label="厂家颜色">
-              {dataBrands.map((item) => (
+            <div className="curve-tabs" role="tablist" aria-label="能效视图切换">
+              {efficiencyPanes.map((pane) => (
                 <button
-                  className={brand === item ? "selected" : ""}
-                  key={item}
-                  onClick={() => setBrand(brand === item ? "全部" : item)}
+                  aria-selected={efficiencyPane === pane.id}
+                  className={efficiencyPane === pane.id ? "active" : ""}
+                  key={pane.id}
+                  onClick={() => setEfficiencyPane(pane.id)}
+                  role="tab"
                   type="button"
                 >
-                  <span style={{ background: getColor(item) }} />
-                  {item}
+                  {pane.label}
                 </button>
               ))}
             </div>
 
-            <table className="rank-table">
-              <thead>
-                <tr>
-                  <th>型号</th>
-                  <th>厂家</th>
-                  <th>分数</th>
-                </tr>
-              </thead>
-              <tbody>
-                {visibleItems.slice(0, 12).map((item) => (
-                  <tr
-                    aria-label={`查看 ${item.model} 规格`}
-                    key={`${activeCategory.id}-${item.brand}-${item.model}`}
-                    onClick={() => setSelectedItem(item)}
-                    onKeyDown={(event) => openRowFromKeyboard(event, item)}
-                    role="button"
-                    tabIndex={0}
-                  >
-                    <td>{item.model}</td>
-                    <td>{item.brand}</td>
-                    <td>{formatNumber(item.score)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </aside>
-        </section>
+            {efficiencyPane !== "chart" ? (
+              <BrandLegend brands={dataBrands} selected={brand} onSelect={setBrand} />
+            ) : null}
 
-        {activeCategory.curves ? (
-          <section className="curve-section">
-            <div className="section-heading">
-              <div>
-                <p>能效对比</p>
-                <h2>{activeCategory.axisLabel}</h2>
-              </div>
-              <span>分/W 越高越好</span>
-            </div>
-            <EfficiencyChart curves={filteredCurves} onSelect={selectCurve} />
+            {efficiencyPane === "chart" ? (
+              <CurveChart
+                curves={visibleCurves}
+                onSelect={selectCurve}
+                onToggle={toggleCurveVisibility}
+                onToggleGroup={setCurveGroupVisibility}
+                onShowAll={() => setVisibleCurveKeys(new Set(visibleCurves.map((curve) => curveKey(curve))))}
+                onHideAll={() => setVisibleCurveKeys(new Set())}
+                showGpuLabel={activeCategory.id === "mobile-gpu-efficiency"}
+                visibleKeys={visibleCurveKeys}
+              />
+            ) : efficiencyPane === "power" ? (
+              <EfficiencyChart curves={visibleCurves} onSelect={selectCurve} />
+            ) : (
+              <RankingBars
+                items={rankingItems}
+                maxScore={maxScore}
+                onSelect={setSelectedItem}
+              />
+            )}
           </section>
-        ) : null}
+        ) : (
+          <section className="content-grid">
+            <div className="rank-panel">
+              <div className="section-heading">
+                <div>
+                  <p>{activeCategory.eyebrow}</p>
+                  <h2>{activeCategory.label}</h2>
+                </div>
+                <span>{activeCategory.unit}</span>
+              </div>
+
+              <RankingBars items={rankingItems} maxScore={maxScore} onSelect={setSelectedItem} />
+            </div>
+
+            <aside className="side-panel">
+              <div className="source-note">
+                <p>当前榜单</p>
+                <h3>{activeCategory.summary}</h3>
+              </div>
+
+              <BrandLegend brands={dataBrands} selected={brand} onSelect={setBrand} />
+
+              <table className="rank-table">
+                <thead>
+                  <tr>
+                    <th>型号</th>
+                    <th>厂家</th>
+                    <th>分数</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {visibleItems.slice(0, 12).map((item) => (
+                    <tr
+                      aria-label={`查看 ${item.model} 规格`}
+                      key={`${activeCategory.id}-${item.brand}-${item.model}`}
+                      onClick={() => setSelectedItem(item)}
+                      onKeyDown={(event) => openRowFromKeyboard(event, item)}
+                      role="button"
+                      tabIndex={0}
+                    >
+                      <td>{item.model}</td>
+                      <td>{item.brand}</td>
+                      <td>
+                        {formatNumber(item.score)}
+                        <small className="score-percent"> {formatRelativePercent(item.score, maxScore)}</small>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </aside>
+          </section>
+        )}
 
         <footer className="site-footer">
           <div>
@@ -387,6 +541,11 @@ export function ChipRankApp() {
               Apple、Samsung、MediaTek、Qualcomm 等公开规格资料；笔记本显卡规格参考 NVIDIA、AMD 与 Notebookcheck
               公开规格资料。能效数据由 SOCPK 图表坐标近似换算，规格资料卡中“待核对”表示当前来源未提供可稳定抽取字段。
             </span>
+            <p className="team-credit">
+              本站数据整理与展示：
+              <a href="mailto:man@18181788.xyz">man@18181788.xyz</a>
+            </p>
+            <p className="site-version">v0.1 · 更新日期 2026-08-07</p>
           </div>
           <div className="source-images">
             <a href="/source-images/desktop-cpu.jpg">台式CPU.jpg</a>
@@ -406,6 +565,78 @@ export function ChipRankApp() {
   );
 }
 
+function RankingBars({
+  items,
+  maxScore,
+  onSelect,
+}: {
+  items: readonly RankingItem[];
+  maxScore: number;
+  onSelect: (item: RankingItem) => void;
+}) {
+  if (!items.length) {
+    return <div className="efficiency-empty">暂无符合筛选的排行数据</div>;
+  }
+
+  return (
+    <div className="bar-list" aria-label="排行榜">
+      {items.map((item, index) => {
+        const width = `${Math.max((item.score / maxScore) * 100, 6)}%`;
+        return (
+          <button
+            className="bar-row"
+            key={`${item.brand}-${item.model}-${index}`}
+            onClick={() => onSelect(item)}
+            type="button"
+          >
+            <div className="rank-index">{index + 1}</div>
+            <div className="bar-copy">
+              <div className="bar-title">
+                <strong>{item.model}</strong>
+                <span style={{ color: getColor(item.brand) }}>{item.brand}</span>
+              </div>
+              <div className="bar-track">
+                <div className="bar-fill" style={{ background: getColor(item.brand), width }}>
+                  <span>
+                    {formatNumber(item.score)}
+                    <small> {formatRelativePercent(item.score, maxScore)}</small>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+function BrandLegend({
+  brands,
+  selected,
+  onSelect,
+}: {
+  brands: readonly string[];
+  selected: string;
+  onSelect: (brand: string) => void;
+}) {
+  return (
+    <div className="brand-legend" aria-label="厂家颜色">
+      {brands.map((item) => (
+        <button
+          className={selected === item ? "selected" : ""}
+          key={item}
+          onClick={() => onSelect(selected === item ? "全部" : item)}
+          type="button"
+        >
+          <span style={{ background: getColor(item) }} />
+          {item}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 function EfficiencyChart({
   curves,
   onSelect,
@@ -418,6 +649,7 @@ function EfficiencyChart({
   }
 
   const maxEfficiency = Math.max(...curves.map((curve) => curve.efficiency), 1);
+  const leaderPeak = curves[0]?.peak || 1;
 
   return (
     <div className="efficiency-chart" aria-label="能效对比排行">
@@ -432,7 +664,7 @@ function EfficiencyChart({
         return (
           <button
             className="efficiency-row"
-            key={`${curve.brand}-${curve.model}`}
+            key={curveKey(curve)}
             onClick={() => onSelect(curve)}
             type="button"
           >
@@ -452,7 +684,9 @@ function EfficiencyChart({
             </span>
             <span className="efficiency-value">
               <strong>{formatNumber(curve.peak)}</strong>
-              <small>分</small>
+              <small>
+                分 <span className="score-percent">{formatRelativePercent(curve.peak, leaderPeak)}</span>
+              </small>
             </span>
             <span className="efficiency-value">
               <strong>{formatNumber(curve.sweetSpotPower)}</strong>
@@ -463,6 +697,354 @@ function EfficiencyChart({
       })}
     </div>
   );
+}
+
+function CurveChart({
+  curves,
+  visibleKeys,
+  onToggle,
+  onToggleGroup,
+  onShowAll,
+  onHideAll,
+  onSelect,
+  showGpuLabel = false,
+}: {
+  curves: readonly CurveSeries[];
+  visibleKeys: ReadonlySet<string>;
+  onToggle: (key: string) => void;
+  onToggleGroup: (keys: readonly string[], visible: boolean) => void;
+  onShowAll: () => void;
+  onHideAll: () => void;
+  onSelect: (curve: CurveSeries) => void;
+  showGpuLabel?: boolean;
+}) {
+  const [hover, setHover] = useState<{
+    key: string;
+    model: string;
+    brand: string;
+    x: number;
+    y: number;
+    svgX: number;
+    svgY: number;
+  } | null>(null);
+
+  const brandGroups = useMemo(() => {
+    const grouped = new Map<string, CurveSeries[]>();
+    for (const curve of curves) {
+      const rows = grouped.get(curve.brand) ?? [];
+      rows.push(curve);
+      grouped.set(curve.brand, rows);
+    }
+    return sortBrands([...grouped.keys()]).map((brand) => ({
+      brand,
+      curves: [...(grouped.get(brand) ?? [])].sort((a, b) => b.efficiency - a.efficiency),
+    }));
+  }, [curves]);
+
+  if (!curves.length) {
+    return <div className="efficiency-empty">暂无符合筛选的功耗曲线</div>;
+  }
+
+  const width = 920;
+  const height = 420;
+  const padding = { top: 28, right: 28, bottom: 48, left: 62 };
+  const plotWidth = width - padding.left - padding.right;
+  const plotHeight = height - padding.top - padding.bottom;
+
+  const activeCurves = curves.filter((curve) => visibleKeys.has(curveKey(curve)));
+  const allPoints = (activeCurves.length ? activeCurves : curves).flatMap((curve) => curve.points);
+  const xMax = Math.max(...allPoints.map((point) => point.x), 1);
+  const yMax = Math.max(...allPoints.map((point) => point.y), 1);
+  const xTicks = niceTicks(0, xMax, 6);
+  const yTicks = niceTicks(0, yMax, 5);
+  const domainX = xTicks[xTicks.length - 1] || xMax;
+  const domainY = yTicks[yTicks.length - 1] || yMax;
+
+  const scaleX = (value: number) => padding.left + (value / domainX) * plotWidth;
+  const scaleY = (value: number) => padding.top + plotHeight - (value / domainY) * plotHeight;
+
+  const colorByKey = new Map(curves.map((curve, index) => [curveKey(curve), getCurveColor(curve, index)]));
+  const indexByKey = new Map(curves.map((curve, index) => [curveKey(curve), index]));
+
+  const handleMove = (event: MouseEvent<SVGSVGElement>) => {
+    if (!activeCurves.length) {
+      setHover(null);
+      return;
+    }
+    const rect = event.currentTarget.getBoundingClientRect();
+    const localX = ((event.clientX - rect.left) / rect.width) * width;
+    const localY = ((event.clientY - rect.top) / rect.height) * height;
+    const power = ((localX - padding.left) / plotWidth) * domainX;
+
+    let best:
+      | {
+          key: string;
+          model: string;
+          brand: string;
+          x: number;
+          y: number;
+          svgX: number;
+          svgY: number;
+          score: number;
+        }
+      | null = null;
+
+    for (const curve of activeCurves) {
+      if (!curve.points.length) continue;
+      let nearest = curve.points[0];
+      let nearestDist = Math.abs(nearest.x - power);
+      for (const point of curve.points) {
+        const dist = Math.abs(point.x - power);
+        if (dist < nearestDist) {
+          nearest = point;
+          nearestDist = dist;
+        }
+      }
+      const svgX = scaleX(nearest.x);
+      const svgY = scaleY(nearest.y);
+      const score = Math.hypot(svgX - localX, svgY - localY);
+      if (!best || score < best.score) {
+        best = {
+          key: curveKey(curve),
+          model: curve.model,
+          brand: curve.brand,
+          x: nearest.x,
+          y: nearest.y,
+          svgX,
+          svgY,
+          score,
+        };
+      }
+    }
+
+    if (!best || best.score > 48) {
+      setHover(null);
+      return;
+    }
+    setHover({
+      key: best.key,
+      model: best.model,
+      brand: best.brand,
+      x: best.x,
+      y: best.y,
+      svgX: best.svgX,
+      svgY: best.svgY,
+    });
+  };
+
+  return (
+    <div className="curve-board">
+      <div className="curve-toolbar">
+        <p>按品牌分行；点品牌名开关整组，点芯片开关单条。一行滑不动时左右滑动，品牌名固定。</p>
+        <div className="curve-toolbar-actions">
+          <button onClick={onShowAll} type="button">
+            全选
+          </button>
+          <button onClick={onHideAll} type="button">
+            清空
+          </button>
+        </div>
+      </div>
+
+      <div className="curve-stage">
+        <svg
+          aria-label="功耗与性能曲线"
+          className="curve-chart"
+          onMouseLeave={() => setHover(null)}
+          onMouseMove={handleMove}
+          role="img"
+          viewBox={`0 0 ${width} ${height}`}
+        >
+          <rect className="curve-plot-bg" height={plotHeight} width={plotWidth} x={padding.left} y={padding.top} />
+          {yTicks.map((tick) => (
+            <g key={`y-${tick}`}>
+              <line
+                className="curve-grid"
+                x1={padding.left}
+                x2={width - padding.right}
+                y1={scaleY(tick)}
+                y2={scaleY(tick)}
+              />
+              <text className="curve-tick" textAnchor="end" x={padding.left - 10} y={scaleY(tick) + 4}>
+                {formatNumber(tick)}
+              </text>
+            </g>
+          ))}
+          {xTicks.map((tick) => (
+            <g key={`x-${tick}`}>
+              <line
+                className="curve-grid"
+                x1={scaleX(tick)}
+                x2={scaleX(tick)}
+                y1={padding.top}
+                y2={height - padding.bottom}
+              />
+              <text className="curve-tick" textAnchor="middle" x={scaleX(tick)} y={height - padding.bottom + 22}>
+                {formatNumber(tick)}
+              </text>
+            </g>
+          ))}
+          <text className="curve-axis-label" textAnchor="middle" x={padding.left + plotWidth / 2} y={height - 8}>
+            功耗 (W)
+          </text>
+          <text
+            className="curve-axis-label"
+            textAnchor="middle"
+            transform={`translate(16 ${padding.top + plotHeight / 2}) rotate(-90)`}
+          >
+            性能分
+          </text>
+
+          {curves.map((curve, index) => {
+            const key = curveKey(curve);
+            if (!visibleKeys.has(key) || !curve.points.length) return null;
+            const color = colorByKey.get(key) ?? getCurveColor(curve, index);
+            const muted = hover && hover.key !== key;
+            const opacity = muted ? 0.18 : 0.95;
+            if (curve.points.length === 1) {
+              const point = curve.points[0];
+              return (
+                <circle
+                  cx={scaleX(point.x)}
+                  cy={scaleY(point.y)}
+                  fill={color}
+                  fillOpacity={opacity}
+                  key={key}
+                  onClick={() => onSelect(curve)}
+                  r={hover?.key === key ? 5.5 : 4.5}
+                  style={{ cursor: "pointer" }}
+                />
+              );
+            }
+            const d = curve.points
+              .map((point, pointIndex) => `${pointIndex === 0 ? "M" : "L"} ${scaleX(point.x)} ${scaleY(point.y)}`)
+              .join(" ");
+            return (
+              <g key={key}>
+                <path
+                  d={d}
+                  fill="none"
+                  onClick={() => onSelect(curve)}
+                  stroke={color}
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeOpacity={opacity}
+                  strokeWidth={hover?.key === key ? 3.2 : 2.2}
+                  style={{ cursor: "pointer" }}
+                />
+                {curve.points.length <= 6
+                  ? curve.points.map((point) => (
+                      <circle
+                        cx={scaleX(point.x)}
+                        cy={scaleY(point.y)}
+                        fill={color}
+                        fillOpacity={opacity}
+                        key={`${key}-${point.x}-${point.y}`}
+                        r="3.2"
+                      />
+                    ))
+                  : null}
+              </g>
+            );
+          })}
+
+          {hover ? (
+            <g>
+              <circle cx={hover.svgX} cy={hover.svgY} fill={colorByKey.get(hover.key) ?? "#2f7f6f"} r="5" />
+              <foreignObject
+                height="72"
+                width="190"
+                x={Math.min(hover.svgX + 12, width - padding.right - 190)}
+                y={Math.max(hover.svgY - 64, padding.top)}
+              >
+                <div className="curve-tooltip">
+                  <strong>{hover.model}</strong>
+                  <span>
+                    {formatNumber(hover.x)} W · {formatNumber(hover.y)} 分
+                  </span>
+                </div>
+              </foreignObject>
+            </g>
+          ) : null}
+        </svg>
+
+        {!activeCurves.length ? <div className="curve-empty-overlay">请在下方图例中勾选要对比的芯片</div> : null}
+      </div>
+
+      <div className="curve-legend" aria-label="按品牌分组的曲线图例">
+        {brandGroups.map((group) => {
+          const groupKeys = group.curves.map((curve) => curveKey(curve));
+          const visibleCount = groupKeys.filter((key) => visibleKeys.has(key)).length;
+          const brandActive = visibleCount === groupKeys.length;
+          const brandPartial = visibleCount > 0 && visibleCount < groupKeys.length;
+
+          return (
+            <div className="curve-legend-row" key={group.brand}>
+              <button
+                aria-pressed={brandActive}
+                className={`curve-legend-brand${brandActive ? " active" : ""}${brandPartial ? " partial" : ""}`}
+                onClick={() => onToggleGroup(groupKeys, !brandActive)}
+                style={{ ["--brand-color" as string]: getColor(group.brand) }}
+                type="button"
+              >
+                <i style={{ background: getColor(group.brand) }} />
+                <strong>{group.brand}</strong>
+                <small>{visibleCount}/{group.curves.length}</small>
+              </button>
+              <div className="curve-legend-scroll">
+                {group.curves.map((curve) => {
+                  const key = curveKey(curve);
+                  const active = visibleKeys.has(key);
+                  const color = colorByKey.get(key) ?? getCurveColor(curve, indexByKey.get(key) ?? 0);
+                  const gpuLabel = showGpuLabel ? getCurveGpuLabel(curve.model) : undefined;
+                  return (
+                    <button
+                      aria-pressed={active}
+                      className={`curve-legend-chip${active ? " active" : ""}`}
+                      key={key}
+                      onClick={() => onToggle(key)}
+                      type="button"
+                    >
+                      <i style={{ background: color }} />
+                      <span>
+                        <strong>{curve.model}</strong>
+                        {gpuLabel ? <small>{gpuLabel}</small> : null}
+                      </span>
+                      <b>{formatNumber(curve.efficiency)} 分/W</b>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function niceTicks(min: number, max: number, count: number) {
+  if (max <= min) return [0, 1];
+  const span = max - min;
+  const step = niceStep(span / Math.max(count - 1, 1));
+  const start = Math.floor(min / step) * step;
+  const end = Math.ceil(max / step) * step;
+  const ticks: number[] = [];
+  for (let value = start; value <= end + step / 2; value += step) {
+    ticks.push(Number(value.toFixed(6)));
+  }
+  return ticks;
+}
+
+function niceStep(raw: number) {
+  const exponent = Math.floor(Math.log10(raw));
+  const fraction = raw / 10 ** exponent;
+  let niceFraction = 1;
+  if (fraction <= 1) niceFraction = 1;
+  else if (fraction <= 2) niceFraction = 2;
+  else if (fraction <= 5) niceFraction = 5;
+  else niceFraction = 10;
+  return niceFraction * 10 ** exponent;
 }
 
 function SpecDrawer({

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ChipRankApp } from "./ChipRankApp";
+import { TrackHomeView } from "./TrackHomeView";
 
 export const metadata: Metadata = {
   title: "ChipRank 芯片性能与能效排行",
@@ -7,5 +8,10 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  return <ChipRankApp />;
+  return (
+    <>
+      <TrackHomeView />
+      <ChipRankApp />
+    </>
+  );
 }
